@@ -1,0 +1,3039 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <meta content="web_standard" name="shell-type" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"
+      rel="stylesheet"
+    />
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;family=Plus+Jakarta+Sans:ital,wght@0,300..800;1,300..800&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      @layer base {
+        html,
+        body {
+          margin: 0;
+          padding: 0;
+        }
+        body {
+          overscroll-behavior: none;
+        }
+        main > :first-child {
+          margin-top: 0 !important;
+        }
+        main > :last-child {
+          margin-bottom: 0 !important;
+        }
+      }
+      ::-webkit-scrollbar {
+        display: none;
+      }
+    </style>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-primary-container": "#3c2600",
+              "surface-container-high": "#f1e7dc",
+              "surface-container-low": "#fcf2e7",
+              "on-secondary": "#ffffff",
+              background: "#fff8f3",
+              "secondary-fixed": "#f7decf",
+              "surface-dim": "#e2d9ce",
+              "on-surface": "#1f1b14",
+              "primary-fixed-dim": "#ecbf7c",
+              "on-surface-variant": "#4f4539",
+              "on-background": "#1f1b14",
+              "surface-container-highest": "#ebe1d6",
+              "tertiary-container": "#9a8f8c",
+              "on-primary": "#ffffff",
+              "tertiary-fixed": "#ede0dc",
+              error: "#ba1a1a",
+              "on-tertiary-fixed-variant": "#4d4543",
+              "surface-container-lowest": "#ffffff",
+              "on-secondary-fixed": "#261910",
+              "inverse-primary": "#ecbf7c",
+              outline: "#807568",
+              "surface-container": "#f6ece1",
+              "on-primary-fixed-variant": "#5f4108",
+              "secondary-fixed-dim": "#dac2b4",
+              "surface-bright": "#fff8f3",
+              "surface-variant": "#ebe1d6",
+              tertiary: "#665c5a",
+              "on-error": "#ffffff",
+              "on-tertiary-container": "#302927",
+              "inverse-surface": "#353028",
+              "error-container": "#ffdad6",
+              "primary-fixed": "#ffddaf",
+              "on-secondary-container": "#725f53",
+              "on-secondary-fixed-variant": "#544339",
+              "inverse-on-surface": "#f9efe4",
+              "on-primary-fixed": "#281800",
+              "primary-container": "#b38b4d",
+              "surface-tint": "#7a581f",
+              "outline-variant": "#d2c4b4",
+              primary: "#7a581f",
+              "on-tertiary-fixed": "#211a18",
+              "on-error-container": "#93000a",
+              surface: "#fff8f3",
+              "on-tertiary": "#ffffff",
+              "secondary-container": "#f4dbcc",
+              "tertiary-fixed-dim": "#d0c4c0",
+              secondary: "#6d5b4f",
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+            spacing: {
+              "space-xs": "0.25rem",
+              gutter: "1.5rem",
+              margin: "3rem",
+              "margin-mobile": "1.25rem",
+              "space-xl": "3rem",
+              "space-md": "1rem",
+              "space-lg": "1.75rem",
+              "gutter-mobile": "1rem",
+              "space-sm": "0.5rem",
+            },
+            fontFamily: {
+              "verse-quote": ["Playfair Display"],
+              "body-md": ["Plus Jakarta Sans"],
+              "headline-lg-mobile": ["Playfair Display"],
+              "headline-lg": ["Playfair Display"],
+              "label-md": ["Plus Jakarta Sans"],
+              "body-sm": ["Plus Jakarta Sans"],
+              "label-lg": ["Plus Jakarta Sans"],
+              "display-lg-mobile": ["Playfair Display"],
+              "headline-sm": ["Playfair Display"],
+              "display-lg": ["Playfair Display"],
+              "label-sm": ["Plus Jakarta Sans"],
+              "body-lg": ["Plus Jakarta Sans"],
+              "headline-md": ["Playfair Display"],
+            },
+            fontSize: {
+              "verse-quote": [
+                "20px",
+                {
+                  lineHeight: "32px",
+                  letterSpacing: "0.02em",
+                  fontWeight: "400",
+                },
+              ],
+              "body-md": ["15px", { lineHeight: "24px", fontWeight: "400" }],
+              "headline-lg-mobile": [
+                "28px",
+                { lineHeight: "36px", fontWeight: "400" },
+              ],
+              "headline-lg": [
+                "40px",
+                {
+                  lineHeight: "48px",
+                  letterSpacing: "-0.01em",
+                  fontWeight: "400",
+                },
+              ],
+              "label-md": [
+                "12px",
+                {
+                  lineHeight: "16px",
+                  letterSpacing: "0.06em",
+                  fontWeight: "500",
+                },
+              ],
+              "body-sm": ["13px", { lineHeight: "20px", fontWeight: "400" }],
+              "label-lg": [
+                "14px",
+                {
+                  lineHeight: "20px",
+                  letterSpacing: "0.04em",
+                  fontWeight: "600",
+                },
+              ],
+              "display-lg-mobile": [
+                "36px",
+                {
+                  lineHeight: "44px",
+                  letterSpacing: "-0.01em",
+                  fontWeight: "400",
+                },
+              ],
+              "headline-sm": [
+                "22px",
+                { lineHeight: "30px", fontWeight: "500" },
+              ],
+              "display-lg": [
+                "56px",
+                {
+                  lineHeight: "64px",
+                  letterSpacing: "-0.02em",
+                  fontWeight: "400",
+                },
+              ],
+              "label-sm": [
+                "11px",
+                {
+                  lineHeight: "14px",
+                  letterSpacing: "0.08em",
+                  fontWeight: "600",
+                },
+              ],
+              "body-lg": ["18px", { lineHeight: "28px", fontWeight: "400" }],
+              "headline-md": [
+                "28px",
+                { lineHeight: "36px", fontWeight: "500" },
+              ],
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body
+    class="bg-background font-body-md text-on-surface antialiased selection:bg-primary-fixed selection:text-on-primary-fixed"
+  >
+    <header class="fixed top-0 left-0 right-0 z-50">
+      <div
+        class="w-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm py-1.5 px-gutter-mobile md:px-gutter text-center tracking-wider uppercase"
+      >
+        <div
+          class="max-w-7xl mx-auto flex items-center justify-center gap-space-xs md:gap-space-sm overflow-hidden text-ellipsis whitespace-nowrap"
+        >
+          <span>Receba diariamente amor, fé e gratidão!</span
+          ><span class="opacity-50">•</span><span>Feito à mão</span
+          ><span class="opacity-50">•</span><span>Inspirado pela fé</span
+          ><span class="opacity-50">•</span><span>Criado com amor</span>
+        </div>
+      </div>
+      <div
+        class="w-full bg-surface/85 backdrop-blur-xl shadow-[0_12px_32px_-8px_rgba(44,37,35,0.07)]"
+      >
+        <div
+          class="h-20 max-w-7xl mx-auto px-gutter-mobile md:px-gutter lg:px-margin flex items-center justify-between gap-space-md"
+        >
+          <div class="flex items-center gap-space-sm sm:gap-space-md shrink-0">
+            <img
+              alt="ORANDO SENHOR Logo"
+              class="h-8 w-auto object-contain"
+              src="https://lh3.googleusercontent.com/aida/ALJJyrDGddcw7RfQU-xju3lmzVJlnRSJZ7ypYb3ScF0jrtsygxUwREWZQRG_oS8egclBhrXLt1pWfqHRiZ743EEPAa0xuPPPa26kyitdHC-Aoxx9KWK5tF5OKzmonRUwLdYVy4yaxlx_DWo3--8qdtkCBP-flBta2bhT7X-8u3hOgzMnjqiBOzWxI_VNMAXoqkDqlZpCx2hKfckbOM2sPchSBdGJJFL9zeK1EKpstYzUikF_"
+            /><a
+              class="font-headline-sm text-headline-sm text-on-surface tracking-wide uppercase hover:text-primary transition-colors"
+              href="#hero"
+              >ORANDO SENHOR</a
+            >
+          </div>
+          <nav
+            class="hidden xl:flex items-center gap-space-lg"
+            data-active-classes="text-primary font-semibold"
+          >
+            <a
+              class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors py-1"
+              data-path="inicio"
+              href="#hero"
+              >Início</a
+            ><a
+              class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors py-1"
+              data-path="nossos-potes"
+              href="#nossos-potes"
+              >Nossos Potes</a
+            ><a
+              class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors py-1"
+              data-path="colecao-de-natal"
+              href="#natal"
+              >Coleção de Natal</a
+            ><a
+              class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors py-1"
+              data-path="complementos"
+              href="#complementos"
+              >Complementos</a
+            ><a
+              class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors py-1"
+              data-path="sobre-nos"
+              href="#sobre-nos"
+              >Sobre Nós</a
+            ><a
+              class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors py-1"
+              data-path="perguntas-frequentes"
+              href="#faq"
+              >Perguntas Frequentes</a
+            >
+          </nav>
+          <div class="flex items-center gap-space-sm sm:gap-space-md shrink-0">
+            <a
+              class="hidden sm:inline-flex items-center justify-center px-space-lg py-space-sm bg-primary-container text-on-primary font-label-lg text-label-lg rounded-xl shadow-[0_4px_12px_-2px_rgba(44,37,35,0.06)] hover:bg-primary transition-all duration-300"
+              href="https://api.whatsapp.com/send?phone=5513997204589&amp;text=Ol%C3%A1!%20Gostaria%20de%20fazer%20um%20pedido%20na%20ORANDO%20SENHOR."
+              rel="noopener noreferrer" target="_blank"
+              >Faça seu pedido</a
+            >
+          </div>
+        </div>
+      </div>
+    </header>
+    <main class="w-full pt-28 bg-background min-h-screen">
+      <div class="flex flex-col w-full max-w-6xl mx-auto">
+        <!-- ========================================== -->
+        <!-- 2. HERO SECTION                            -->
+        <!-- ========================================== -->
+        <section
+          class="relative overflow-hidden pt-space-md pb-space-xl"
+          id="hero"
+        >
+          <div
+            class="max-w-7xl mx-auto px-gutter-mobile md:px-gutter lg:px-margin"
+          >
+            <!-- Tagline Pill -->
+            <div
+              class="flex items-center justify-center md:justify-start mb-space-sm"
+            >
+              <span
+                class="inline-flex items-center gap-space-xs px-space-md py-1 bg-surface-container text-on-surface-variant font-label-sm text-label-sm tracking-widest uppercase rounded-full shadow-sm"
+              >
+                <span
+                  class="w-1.5 h-1.5 rounded-full bg-primary-container"
+                ></span>
+                Feito à mão • Inspirado pela fé • Criado com amor
+              </span>
+            </div>
+            <!-- Main Asymmetric Grid -->
+            <div
+              class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-center"
+            >
+              <!-- Content Column -->
+              <div
+                class="lg:col-span-7 space-y-space-md text-center md:text-left"
+              >
+                <h1
+                  class="font-headline-lg text-headline-lg text-on-surface tracking-tight leading-tight"
+                >
+                  Presentes artesanais com fé e propósito.
+                </h1>
+                <p
+                  class="font-verse-quote text-verse-quote text-secondary italic font-normal"
+                >
+                  "Mais do que um presente, uma expressão de fé."
+                </p>
+                <p
+                  class="font-body-lg text-body-lg text-on-surface-variant max-w-xl"
+                >
+                  Leve a Palavra de Deus para os pequenos momentos da vida com
+                  nossos Potes de Bênção. Feitos artesanalmente, cada detalhe
+                  carrega amor, delicadeza e um propósito especial: aproximar
+                  corações de Deus.
+                </p>
+                <!-- Price Highlight Badge -->
+                <div
+                  class="inline-flex items-center gap-space-sm bg-surface-container-high/80 px-space-md py-space-xs rounded-xl shadow-sm"
+                >
+                  <span
+                    class="material-symbols-outlined text-primary text-[22px]"
+                    style="font-variation-settings: &quot;FILL&quot; 1"
+                    >auto_awesome</span
+                  >
+                  <span
+                    class="font-label-lg text-label-lg text-on-primary-container"
+                  >
+                    Potes de Bênção a partir de <strong>R$ 33,00</strong>
+                  </span>
+                </div>
+                <!-- CTAs -->
+                <div
+                  class="flex flex-col sm:flex-row items-center justify-center md:justify-start gap-space-sm pt-space-xs"
+                >
+                  <a
+                    class="w-full sm:w-auto inline-flex items-center justify-center gap-space-xs px-space-lg py-space-sm bg-primary-container text-on-primary font-label-lg text-label-lg rounded-xl shadow-md hover:bg-primary transition-all duration-300"
+                    href="#nossos-potes"
+                  >
+                    <span>Conheça nossos Potes</span>
+                    <span class="material-symbols-outlined text-[18px]"
+                      >arrow_downward</span
+                    >
+                  </a>
+                  <a
+                    class="w-full sm:w-auto inline-flex items-center justify-center gap-space-xs px-space-lg py-space-sm bg-surface-container text-on-surface font-label-lg text-label-lg rounded-xl shadow-sm hover:bg-surface-container-highest transition-all duration-300"
+                    href="#contato"
+                  >
+                    <span
+                      class="material-symbols-outlined text-primary text-[18px]"
+                      >chat</span
+                    >
+                    <span>Faça seu pedido</span>
+                  </a>
+                </div>
+                <!-- Slogan Quote Bar -->
+                <div
+                  class="pt-space-sm flex items-center justify-center md:justify-start gap-space-sm text-secondary font-verse-quote text-verse-quote italic"
+                >
+                  <span class="h-px w-10 bg-outline-variant"></span>
+                  <span>Receba diariamente amor, fé e gratidão!</span>
+                </div>
+              </div>
+              <!-- Visual Column / Artisanal Jar Showcase -->
+              <div class="lg:col-span-5 relative">
+                <div
+                  class="relative bg-surface-container-lowest p-space-sm rounded-3xl shadow-xl"
+                >
+                  <!-- Decorative Aura Glow Behind Image -->
+                  <div
+                    class="absolute -inset-4 bg-gradient-to-tr from-primary-fixed-dim/20 to-secondary-container/40 rounded-3xl blur-2xl -z-10"
+                  ></div>
+                  <div
+                    class="overflow-hidden rounded-2xl relative aspect-[4/5] bg-surface-container"
+                  >
+                    <img
+                      class="w-full h-full object-cover transform hover:scale-105 transition-transform duration-700"
+                      data-alt="Handcrafted glass blessing jar filled with small scrolled Bible verses rolled and tied with delicate golden brass rings and cork lid resting on a rustic wooden tray over beige linen fabric, natural gentle daylight, aesthetic Christian devotional keepsakes"
+                      src="https://lh3.googleusercontent.com/aida-public/AB6AXuCJy2kl2ni_tPRGlzm-_qcns56HHtYVeB0Su0kDD86n3BG3mAx5PRkl29eGH1pd9JR0KviozZreK6ySVdzmmfm_pW6Et_rwhQHFtx_S5318iwWHQhW2jX1z4yX7L8QA8rU7Ucao3TJbAk4VFkf9jCrwwm9y0gQ8p0y3So5FMR0z11Iq8-WUHWiBhSDHQfgteKrUB03vw4i-JTFJLkeeCSTWoGh_rjTGLLCjBG32UJE"
+                    />
+                    <!-- Floating Glassmorphism Blessing Tag -->
+                    <div
+                      class="absolute bottom-4 left-4 right-4 bg-surface/90 backdrop-blur-md p-space-sm rounded-xl shadow-md flex items-center gap-space-sm"
+                    >
+                      <div
+                        class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center shrink-0"
+                      >
+                        <span
+                          class="material-symbols-outlined text-primary text-[20px]"
+                          style="font-variation-settings: &quot;FILL&quot; 1"
+                          >game_playable</span
+                        >
+                      </div>
+                      <div class="min-w-0">
+                        <p
+                          class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-semibold"
+                        >
+                          Artesanal &amp; Devocional
+                        </p>
+                        <p
+                          class="font-body-sm text-body-sm text-on-surface truncate"
+                        >
+                          Versículos bíblicos enrolados à mão com argolinhas
+                          douradas
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- ========================================== -->
+        <!-- 3. CONEXÃO EMOCIONAL                       -->
+        <!-- ========================================== -->
+        <section class="py-space-xl bg-surface-container-low/60">
+          <div
+            class="max-w-7xl mx-auto px-gutter-mobile md:px-gutter lg:px-margin"
+          >
+            <!-- Section Header -->
+            <div
+              class="max-w-2xl mx-auto text-center space-y-space-xs mb-space-lg"
+            >
+              <span
+                class="font-label-sm text-label-sm tracking-widest text-primary uppercase font-semibold"
+                >Um Respiro na Rotina</span
+              >
+              <h2 class="font-headline-lg text-headline-lg text-on-surface">
+                Uma palavra de fé pode transformar o seu dia.
+              </h2>
+              <div
+                class="w-12 h-0.5 bg-primary-container mx-auto my-space-xs"
+              ></div>
+            </div>
+            <!-- Grid of Reflective Prose Cards -->
+            <div
+              class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-md"
+            >
+              <!-- Card 1 -->
+              <div
+                class="bg-surface-container-lowest p-space-lg rounded-2xl shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow duration-300"
+              >
+                <div class="space-y-space-sm">
+                  <span
+                    class="material-symbols-outlined text-primary-container text-[32px]"
+                    >favorite</span
+                  >
+                  <p class="font-body-md text-body-md text-on-surface-variant">
+                    Há dias em que precisamos de força. Outros em que buscamos
+                    conforto, esperança ou simplesmente um momento para
+                    agradecer.
+                  </p>
+                </div>
+                <span
+                  class="font-label-sm text-label-sm text-outline uppercase tracking-wider mt-space-md"
+                  >01 • Conforto</span
+                >
+              </div>
+              <!-- Card 2 -->
+              <div
+                class="bg-surface-container-lowest p-space-lg rounded-2xl shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow duration-300"
+              >
+                <div class="space-y-space-sm">
+                  <span
+                    class="material-symbols-outlined text-primary-container text-[32px]"
+                    >spa</span
+                  >
+                  <p class="font-body-md text-body-md text-on-surface-variant">
+                    Em meio à correria da rotina, dedicar alguns instantes à
+                    Palavra de Deus é uma maneira especial de cultivar a fé e
+                    renovar a esperança.
+                  </p>
+                </div>
+                <span
+                  class="font-label-sm text-label-sm text-outline uppercase tracking-wider mt-space-md"
+                  >02 • Renovação</span
+                >
+              </div>
+              <!-- Card 3 -->
+              <div
+                class="bg-surface-container-lowest p-space-lg rounded-2xl shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow duration-300"
+              >
+                <div class="space-y-space-sm">
+                  <span
+                    class="material-symbols-outlined text-primary-container text-[32px]"
+                    >wb_sunny</span
+                  >
+                  <p class="font-body-md text-body-md text-on-surface-variant">
+                    Foi pensando nesses momentos que nasceu a ORANDO SENHOR:
+                    para aproximar os ensinamentos divinos do seu cotidiano mais
+                    singelo.
+                  </p>
+                </div>
+                <span
+                  class="font-label-sm text-label-sm text-outline uppercase tracking-wider mt-space-md"
+                  >03 • Propósito</span
+                >
+              </div>
+              <!-- Card 4 -->
+              <div
+                class="bg-surface-container-lowest p-space-lg rounded-2xl shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow duration-300"
+              >
+                <div class="space-y-space-sm">
+                  <span
+                    class="material-symbols-outlined text-primary-container text-[32px]"
+                    >nature</span
+                  >
+                  <p class="font-body-md text-body-md text-on-surface-variant">
+                    Para que, através de pequenas mensagens, você possa
+                    encontrar grandes ensinamentos e lembrar que a presença de
+                    Deus está em cada etapa da sua caminhada.
+                  </p>
+                </div>
+                <span
+                  class="font-label-sm text-label-sm text-outline uppercase tracking-wider mt-space-md"
+                  >04 • Presença</span
+                >
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- ========================================== -->
+        <!-- 4. CONHEÇA O POTE DE BÊNÇÃO                -->
+        <!-- ========================================== -->
+        <section class="py-space-xl">
+          <div
+            class="max-w-7xl mx-auto px-gutter-mobile md:px-gutter lg:px-margin"
+          >
+            <div
+              class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-center"
+            >
+              <!-- Visual Presentation -->
+              <div class="lg:col-span-5 order-2 lg:order-1">
+                <div
+                  class="bg-surface-container-high rounded-3xl p-space-md shadow-md"
+                >
+                  <div
+                    class="aspect-square rounded-2xl overflow-hidden bg-surface-container"
+                  >
+                    <img
+                      class="w-full h-full object-cover"
+                      data-alt="Close up photography of delicate rolled paper scriptures held by tiny gold brass rings inside a clear glass jar on a soft neutral linen tablecloth, serene religious aesthetic, warm natural afternoon glow"
+                      src="https://lh3.googleusercontent.com/aida-public/AB6AXuAKaXOtv56JNgfVMZEA21z08UHQbqtlfM9_DW0eKyMszL4le3KxLdTC6zbfjglgEVvpME5AyuyezTkDcpaJ1I6wbjMGnXt07YLqn5Tfs13-GdG6W-TVBI_KkDNoC71-z-wOJhODyzW4_a2RI-m1bhvEnjAIWiVsrygAT3NLmTJ0EVW9Om6q-c0suV5bUCMNTEiIspzSPrCgOU-PWy_W3fFAR5UZT01bdrqIXcz8dd4"
+                    />
+                  </div>
+                  <div
+                    class="mt-space-md p-space-sm bg-surface-container-lowest rounded-xl flex items-center justify-between"
+                  >
+                    <div>
+                      <p
+                        class="font-label-sm text-label-sm uppercase tracking-wider text-outline"
+                      >
+                        Papel Nobre 90g
+                      </p>
+                      <p class="font-label-lg text-label-lg text-on-surface">
+                        Argolinhas de Alumínio Douradas
+                      </p>
+                    </div>
+                    <span
+                      class="material-symbols-outlined text-primary-container text-[28px]"
+                      >verified</span
+                    >
+                  </div>
+                </div>
+              </div>
+              <!-- Narrative & Steps -->
+              <div class="lg:col-span-7 order-1 lg:order-2 space-y-space-md">
+                <div class="space-y-space-xs">
+                  <span
+                    class="font-label-sm text-label-sm tracking-widest text-primary uppercase font-semibold"
+                    >Experiência Diária</span
+                  >
+                  <h2 class="font-headline-lg text-headline-lg text-on-surface">
+                    Um pequeno pote, muitas mensagens e um grande propósito.
+                  </h2>
+                </div>
+                <p class="font-body-md text-body-md text-on-surface-variant">
+                  O Pote de Bênção reúne versículos bíblicos cuidadosamente
+                  preparados para proporcionar momentos de reflexão, esperança e
+                  conexão com Deus. Cada mensagem é delicadamente enrolada e
+                  envolvida por uma argolinha, tornando a experiência de receber
+                  a Palavra ainda mais especial. Ideal para ter em casa, no
+                  trabalho, em seu espaço de oração ou para presentear alguém
+                  que você ama.
+                </p>
+                <!-- 3 Steps -->
+                <div class="space-y-space-sm pt-space-xs">
+                  <h3 class="font-headline-sm text-headline-sm text-on-surface">
+                    Como funciona?
+                  </h3>
+                  <div class="grid grid-cols-1 md:grid-cols-3 gap-space-sm">
+                    <div
+                      class="bg-surface-container p-space-md rounded-2xl space-y-space-xs shadow-sm"
+                    >
+                      <span
+                        class="font-label-sm text-label-sm font-bold text-on-primary bg-primary-container w-7 h-7 rounded-full inline-flex items-center justify-center"
+                        >01</span
+                      >
+                      <h4
+                        class="font-label-lg text-label-lg text-on-surface font-semibold"
+                      >
+                        Escolha seu momento
+                      </h4>
+                      <p
+                        class="font-body-sm text-body-sm text-on-surface-variant"
+                      >
+                        Reserve alguns instantes do seu dia para estar em
+                        sintonia com sua fé.
+                      </p>
+                    </div>
+                    <div
+                      class="bg-surface-container p-space-md rounded-2xl space-y-space-xs shadow-sm"
+                    >
+                      <span
+                        class="font-label-sm text-label-sm font-bold text-on-primary bg-primary-container w-7 h-7 rounded-full inline-flex items-center justify-center"
+                        >02</span
+                      >
+                      <h4
+                        class="font-label-lg text-label-lg text-on-surface font-semibold"
+                      >
+                        Retire uma mensagem
+                      </h4>
+                      <p
+                        class="font-body-sm text-body-sm text-on-surface-variant"
+                      >
+                        Escolha aleatoriamente um dos versículos do seu Pote de
+                        Bênção.
+                      </p>
+                    </div>
+                    <div
+                      class="bg-surface-container p-space-md rounded-2xl space-y-space-xs shadow-sm"
+                    >
+                      <span
+                        class="font-label-sm text-label-sm font-bold text-on-primary bg-primary-container w-7 h-7 rounded-full inline-flex items-center justify-center"
+                        >03</span
+                      >
+                      <h4
+                        class="font-label-lg text-label-lg text-on-surface font-semibold"
+                      >
+                        Acolha a Palavra
+                      </h4>
+                      <p
+                        class="font-body-sm text-body-sm text-on-surface-variant"
+                      >
+                        Leia, reflita e carregue esse ensinamento ao longo do
+                        seu dia.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+                <p
+                  class="font-verse-quote text-verse-quote text-secondary italic"
+                >
+                  "Uma maneira simples de tornar a fé parte da sua rotina."
+                </p>
+                <div>
+                  <a
+                    class="inline-flex items-center gap-space-xs px-space-lg py-space-sm bg-primary-container text-on-primary font-label-lg text-label-lg rounded-xl shadow-md hover:bg-primary transition-all duration-300"
+                    href="#nossos-potes"
+                  >
+                    <span>Quero meu Pote de Bênção</span>
+                    <span class="material-symbols-outlined text-[18px]"
+                      >arrow_forward</span
+                    >
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- ========================================== -->
+        <!-- 5. NOSSOS POTES DE BÊNÇÃO                  -->
+        <!-- ========================================== -->
+        <section
+          class="py-space-xl bg-surface-container-low/40"
+          id="nossos-potes"
+        >
+          <div
+            class="max-w-7xl mx-auto px-gutter-mobile md:px-gutter lg:px-margin"
+          >
+            <!-- Section Header -->
+            <div
+              class="max-w-3xl mx-auto text-center space-y-space-xs mb-space-lg"
+            >
+              <span
+                class="font-label-sm text-label-sm tracking-widest text-primary uppercase font-semibold"
+                >Coleção Principal</span
+              >
+              <h2 class="font-headline-lg text-headline-lg text-on-surface">
+                Diferentes formas de compartilhar o mesmo propósito.
+              </h2>
+              <p class="font-body-md text-body-md text-on-surface-variant">
+                Cada modelo possui sua própria beleza, mas todos carregam a
+                mesma essência: levar a Palavra de Deus com amor, cuidado e
+                delicadeza. Escolha aquele que mais combina com você ou com quem
+                deseja presentear.
+              </p>
+            </div>
+            <!-- 7 Product Cards Grid -->
+            <div
+              class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-space-md"
+            >
+              <!-- Card 1: Luxo -->
+              <div
+                class="bg-surface-container-lowest rounded-3xl p-space-md shadow-sm hover:shadow-lg transition-all duration-300 flex flex-col justify-between"
+              >
+                <div class="space-y-space-sm">
+                  <div
+                    class="aspect-[4/3] rounded-2xl overflow-hidden bg-surface-container relative"
+                  >
+                    <img
+                      class="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
+                      data-alt="Artisanal glass jar of blessings named Luxo with ornate black tassel and custom label containing rolled bible verse scrolls, soft morning light on cream textured table"
+                      src="https://lh3.googleusercontent.com/aida-public/AB6AXuA4eBWCjory03Q6PeqZTMMYP9MRjzQLNdBZNEStPwOArTklfwyczxERMt4y-p5WXD_hi4DY0x5CSCKag-G3xPjQRukQ0cOcP7SZL42BZoBEDhXS7yDW778SvmXGu9rTbBk-t2EGTSu4LCF0FqGMjDpCBoxlwEWYzUnJRR2OdTi8vqP9s4LjCRKffl2EQBvPn0qJx3nuS-dwRM-UuG-VkWefbSSTBvgZ3saYft_4hvQ"
+                    />
+                    <span
+                      class="absolute top-3 left-3 bg-surface/90 backdrop-blur-sm px-space-xs py-0.5 rounded-full font-label-sm text-label-sm text-on-surface"
+                      >15 × 9,5 cm</span
+                    >
+                  </div>
+                  <div>
+                    <div class="flex items-center justify-between">
+                      <h3
+                        class="font-headline-sm text-headline-sm text-on-surface"
+                      >
+                        Luxo
+                      </h3>
+                      <span
+                        class="font-headline-sm text-headline-sm text-primary font-bold"
+                        >R$ 65,00</span
+                      >
+                    </div>
+                    <p
+                      class="font-body-sm text-body-sm text-on-surface-variant mt-1"
+                    >
+                      Sofisticação e delicadeza em um presente cheio de
+                      significado.
+                    </p>
+                  </div>
+                  <ul
+                    class="space-y-1 font-body-sm text-body-sm text-secondary bg-surface-container p-space-sm rounded-xl"
+                  >
+                    <li class="flex items-center gap-1.5">
+                      <span
+                        class="material-symbols-outlined text-[16px] text-primary"
+                        >bookmark</span
+                      >Aprox. 90 versículos
+                    </li>
+                    <li class="flex items-center gap-1.5">
+                      <span
+                        class="material-symbols-outlined text-[16px] text-primary"
+                        >local_florist</span
+                      >Vidro decorado artesanal
+                    </li>
+                    <li class="flex items-center gap-1.5">
+                      <span
+                        class="material-symbols-outlined text-[16px] text-primary"
+                        >sell</span
+                      >Tassel preto e rótulo exclusivo
+                    </li>
+                  </ul>
+                </div>
+                <a
+                  href="https://api.whatsapp.com/send?phone=5513997204589&amp;text=Ol%C3%A1!%20Gostaria%20de%20encomendar%20o%20Pote%20de%20B%C3%AAn%C3%A7%C3%A3o%20-%20Luxo%20(R%24%2065%2C00)."
+                  rel="noopener noreferrer" target="_blank"
+                  class="mt-space-md w-full py-space-sm px-space-md bg-surface-container hover:bg-primary-container hover:text-on-primary text-on-surface font-label-lg text-label-lg rounded-xl transition-colors duration-300 flex items-center justify-center gap-1"
+                  ><span>Quero este modelo</span
+                  ><span class="material-symbols-outlined text-[16px]"
+                    >chevron_right</span
+                  ></a
+                >
+              </div>
+              <!-- Card 2: Clássico (Highlighted) -->
+              <div
+                class="bg-surface-container-lowest rounded-3xl p-space-md shadow-md hover:shadow-xl transition-all duration-300 flex flex-col justify-between relative ring-2 ring-primary-container"
+              >
+                <div
+                  class="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-primary-container text-on-primary font-label-sm text-label-sm uppercase tracking-wider px-space-md py-1 rounded-full shadow-sm"
+                >
+                  Mais Escolhido
+                </div>
+                <div class="space-y-space-sm mt-1">
+                  <div
+                    class="aspect-[4/3] rounded-2xl overflow-hidden bg-surface-container relative"
+                  >
+                    <img
+                      class="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
+                      data-alt="Classic glass hermetic jar with 300ml capacity packed with 140 scrolled bible verses wrapped in golden rings with black satin ribbon and label, warm ambient lighting"
+                      src="https://lh3.googleusercontent.com/aida-public/AB6AXuAHWHplKuGHvro9b-9rrNko0dyaaYx-htSjEQ3sLxE17KLVapIBfrbqlykyVLasrlqjktKercYe3ruObZUB6QntTSyNlfWN0G2d-zyEYnHQCx__TkcBLxnTy1bLhcw7n4nULLOoUQnvRR0imQp5NwggoPqp0g_Z_Y7FhIgcIMBD8oTK_3Ad3A0Jwl-hxgIZ85z9PYOCumSH5WUoxKvPt55lc19fRzOLJJoRXag_iwI"
+                    />
+                    <span
+                      class="absolute top-3 left-3 bg-surface/90 backdrop-blur-sm px-space-xs py-0.5 rounded-full font-label-sm text-label-sm text-on-surface"
+                      >14 × 7 cm • 300 ml</span
+                    >
+                  </div>
+                  <div>
+                    <div class="flex items-center justify-between">
+                      <h3
+                        class="font-headline-sm text-headline-sm text-on-surface"
+                      >
+                        Clássico
+                      </h3>
+                      <span
+                        class="font-headline-sm text-headline-sm text-primary font-bold"
+                        >R$ 56,00</span
+                      >
+                    </div>
+                    <p
+                      class="font-body-sm text-body-sm text-on-surface-variant mt-1"
+                    >
+                      Uma escolha atemporal para cultivar momentos de fé
+                      diariamente.
+                    </p>
+                  </div>
+                  <ul
+                    class="space-y-1 font-body-sm text-body-sm text-secondary bg-surface-container p-space-sm rounded-xl"
+                  >
+                    <li class="flex items-center gap-1.5">
+                      <span
+                        class="material-symbols-outlined text-[16px] text-primary"
+                        >bookmark</span
+                      >Aprox. 140 versículos bíblicos
+                    </li>
+                    <li class="flex items-center gap-1.5">
+                      <span
+                        class="material-symbols-outlined text-[16px] text-primary"
+                        >lock</span
+                      >Vidro com tampa hermética
+                    </li>
+                    <li class="flex items-center gap-1.5">
+                      <span
+                        class="material-symbols-outlined text-[16px] text-primary"
+                        >sell</span
+                      >Fio acetinado preto e rótulo
+                    </li>
+                  </ul>
+                </div>
+                <a
+                  href="https://api.whatsapp.com/send?phone=5513997204589&amp;text=Ol%C3%A1!%20Gostaria%20de%20encomendar%20o%20Pote%20de%20B%C3%AAn%C3%A7%C3%A3o%20-%20Cl%C3%A1ssico%20(R%24%2056%2C00)."
+                  rel="noopener noreferrer" target="_blank"
+                  class="mt-space-md w-full py-space-sm px-space-md bg-primary-container text-on-primary font-label-lg text-label-lg rounded-xl shadow hover:bg-primary transition-colors duration-300 flex items-center justify-center gap-1"
+                  ><span>Quero este modelo</span
+                  ><span class="material-symbols-outlined text-[16px]"
+                    >chevron_right</span
+                  ></a
+                >
+              </div>
+              <!-- Card 3: Potiche -->
+              <div
+                class="bg-surface-container-lowest rounded-3xl p-space-md shadow-sm hover:shadow-lg transition-all duration-300 flex flex-col justify-between"
+              >
+                <div class="space-y-space-sm">
+                  <div
+                    class="aspect-[4/3] rounded-2xl overflow-hidden bg-surface-container relative"
+                  >
+                    <img
+                      class="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
+                      data-alt="Cut crystal glass potiche jar for religious gifts with scrolled messages and black tassel detail on wooden base, cozy bedroom desk scenery"
+                      src="https://lh3.googleusercontent.com/aida-public/AB6AXuA6_qqPSUJ0Rhg1jmuo6pFwLuXMU0XNyLbCqu_2iZR4BYkYfBcxuVyv3F278qpA3DlLwGWjD6FDaZT_McchAF53ogo8c81S2XdE6PNpq3A9uqu_YAdh3MFRvSQlCVP9jW7Tfv1C6rxafk8K6nXgrsa1qOl7_aZ-zShRwj8T1LAPa0RtZdIRVv992d3Roe2QmNnYKXKxPRXk9PfWffJIogOsOYVQOW5Dv2euM8ShNXA"
+                    />
+                    <span
+                      class="absolute top-3 left-3 bg-surface/90 backdrop-blur-sm px-space-xs py-0.5 rounded-full font-label-sm text-label-sm text-on-surface"
+                      >9,4 × 8,3 cm</span
+                    >
+                  </div>
+                  <div>
+                    <div class="flex items-center justify-between">
+                      <h3
+                        class="font-headline-sm text-headline-sm text-on-surface"
+                      >
+                        Potiche
+                      </h3>
+                      <span
+                        class="font-headline-sm text-headline-sm text-primary font-bold"
+                        >R$ 43,00</span
+                      >
+                    </div>
+                    <p
+                      class="font-body-sm text-body-sm text-on-surface-variant mt-1"
+                    >
+                      O encanto do vidro lapidado unido à beleza da Palavra de
+                      Deus.
+                    </p>
+                  </div>
+                  <ul
+                    class="space-y-1 font-body-sm text-body-sm text-secondary bg-surface-container p-space-sm rounded-xl"
+                  >
+                    <li class="flex items-center gap-1.5">
+                      <span
+                        class="material-symbols-outlined text-[16px] text-primary"
+                        >bookmark</span
+                      >Aprox. 70 versículos
+                    </li>
+                    <li class="flex items-center gap-1.5">
+                      <span
+                        class="material-symbols-outlined text-[16px] text-primary"
+                        >diamond</span
+                      >Vidro lapidado premium
+                    </li>
+                    <li class="flex items-center gap-1.5">
+                      <span
+                        class="material-symbols-outlined text-[16px] text-primary"
+                        >sell</span
+                      >Tassel preto e rótulo
+                    </li>
+                  </ul>
+                </div>
+                <a
+                  href="https://api.whatsapp.com/send?phone=5513997204589&amp;text=Ol%C3%A1!%20Gostaria%20de%20encomendar%20o%20Pote%20de%20B%C3%AAn%C3%A7%C3%A3o%20-%20Potiche%20(R%24%2043%2C00)."
+                  rel="noopener noreferrer" target="_blank"
+                  class="mt-space-md w-full py-space-sm px-space-md bg-surface-container hover:bg-primary-container hover:text-on-primary text-on-surface font-label-lg text-label-lg rounded-xl transition-colors duration-300 flex items-center justify-center gap-1"
+                  ><span>Quero este modelo</span
+                  ><span class="material-symbols-outlined text-[16px]"
+                    >chevron_right</span
+                  ></a
+                >
+              </div>
+              <!-- Card 4: Mini Potiche -->
+              <div
+                class="bg-surface-container-lowest rounded-3xl p-space-md shadow-sm hover:shadow-lg transition-all duration-300 flex flex-col justify-between"
+              >
+                <div class="space-y-space-sm">
+                  <div
+                    class="aspect-[4/3] rounded-2xl overflow-hidden bg-surface-container relative"
+                  >
+                    <img
+                      class="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
+                      data-alt="Mini decorated glass potiche container with golden initial charm and grosgrain ribbon holding 50 mini rolled bible scriptures on soft linen backdrop"
+                      src="https://lh3.googleusercontent.com/aida-public/AB6AXuALy2QgHV6sfjDMtzSI1mcrRJgojzuZ6O6k82ZwC-ctMC7veXfYGp2RgExbfOV6jK5qhRStV0HFfSZHqxDaT-uptSLLe99gyReVSwL6WBtvePtrCQsegY1XFtLDWXo1GhDRo9OC6u3UWjDv4kx9mwWVETdFVzcQdI3nAZnKgz0N2p0jdlE07zDWD0wKBEFUs96lNLhvq3U5xsKP04HANok5n4OIgYYc92Rkg3fmkjw"
+                    />
+                    <span
+                      class="absolute top-3 left-3 bg-surface/90 backdrop-blur-sm px-space-xs py-0.5 rounded-full font-label-sm text-label-sm text-on-surface"
+                      >9 × 6,5 cm</span
+                    >
+                  </div>
+                  <div>
+                    <div class="flex items-center justify-between">
+                      <h3
+                        class="font-headline-sm text-headline-sm text-on-surface"
+                      >
+                        Mini Potiche
+                      </h3>
+                      <span
+                        class="font-headline-sm text-headline-sm text-primary font-bold"
+                        >R$ 38,00</span
+                      >
+                    </div>
+                    <p
+                      class="font-body-sm text-body-sm text-on-surface-variant mt-1"
+                    >
+                      Pequeno no tamanho, especial em seu significado.
+                    </p>
+                  </div>
+                  <ul
+                    class="space-y-1 font-body-sm text-body-sm text-secondary bg-surface-container p-space-sm rounded-xl"
+                  >
+                    <li class="flex items-center gap-1.5">
+                      <span
+                        class="material-symbols-outlined text-[16px] text-primary"
+                        >bookmark</span
+                      >Aprox. 50 versículos
+                    </li>
+                    <li class="flex items-center gap-1.5">
+                      <span
+                        class="material-symbols-outlined text-[16px] text-primary"
+                        >stars</span
+                      >Fita gorgurão &amp; letra dourada
+                    </li>
+                    <li class="flex items-center gap-1.5">
+                      <span
+                        class="material-symbols-outlined text-[16px] text-primary"
+                        >sell</span
+                      >Vidro decorado com charme
+                    </li>
+                  </ul>
+                </div>
+                <a
+                  href="https://api.whatsapp.com/send?phone=5513997204589&amp;text=Ol%C3%A1!%20Gostaria%20de%20encomendar%20o%20Pote%20de%20B%C3%AAn%C3%A7%C3%A3o%20-%20Mini%20Potiche%20(R%24%2038%2C00)."
+                  rel="noopener noreferrer" target="_blank"
+                  class="mt-space-md w-full py-space-sm px-space-md bg-surface-container hover:bg-primary-container hover:text-on-primary text-on-surface font-label-lg text-label-lg rounded-xl transition-colors duration-300 flex items-center justify-center gap-1"
+                  ><span>Quero este modelo</span
+                  ><span class="material-symbols-outlined text-[16px]"
+                    >chevron_right</span
+                  ></a
+                >
+              </div>
+              <!-- Card 5: Petit -->
+              <div
+                class="bg-surface-container-lowest rounded-3xl p-space-md shadow-sm hover:shadow-lg transition-all duration-300 flex flex-col justify-between"
+              >
+                <div class="space-y-space-sm">
+                  <div
+                    class="aspect-[4/3] rounded-2xl overflow-hidden bg-surface-container relative"
+                  >
+                    <img
+                      class="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
+                      data-alt="Petit glass jar with hermetic seal clamp, 140ml capacity, delicate satin ribbon holding 60 rolled scripture verses on warm wooden shelf"
+                      src="https://lh3.googleusercontent.com/aida-public/AB6AXuCXhKi7Cuvgh-ThlXzDMZze831ncrxZl9bWuWZq4hmQ16-AMA0GVMryNIvbf2QghFIR3-o_om-ez2Zbgyj0ZY46xHP-mL-Y_9xOFV3i-0qd9V4I75MgeWCEzHqpBeWk7rkpko1Cx5bSGXWtMh7sLItLsuRwbb7pPYm-ynGJaitshtywmfZnBms4uJOuIKJwXgOStlhwi0RAEq6It9vPCzQ5YHyoqUNaIiyBt7MQUlA"
+                    />
+                    <span
+                      class="absolute top-3 left-3 bg-surface/90 backdrop-blur-sm px-space-xs py-0.5 rounded-full font-label-sm text-label-sm text-on-surface"
+                      >8 × 6,5 cm • 140 ml</span
+                    >
+                  </div>
+                  <div>
+                    <div class="flex items-center justify-between">
+                      <h3
+                        class="font-headline-sm text-headline-sm text-on-surface"
+                      >
+                        Petit
+                      </h3>
+                      <span
+                        class="font-headline-sm text-headline-sm text-primary font-bold"
+                        >R$ 38,00</span
+                      >
+                    </div>
+                    <p
+                      class="font-body-sm text-body-sm text-on-surface-variant mt-1"
+                    >
+                      Uma delicada maneira de demonstrar carinho e compartilhar
+                      a fé.
+                    </p>
+                  </div>
+                  <ul
+                    class="space-y-1 font-body-sm text-body-sm text-secondary bg-surface-container p-space-sm rounded-xl"
+                  >
+                    <li class="flex items-center gap-1.5">
+                      <span
+                        class="material-symbols-outlined text-[16px] text-primary"
+                        >bookmark</span
+                      >Aprox. 60 versículos
+                    </li>
+                    <li class="flex items-center gap-1.5">
+                      <span
+                        class="material-symbols-outlined text-[16px] text-primary"
+                        >lock</span
+                      >Tampa hermética de vidro
+                    </li>
+                    <li class="flex items-center gap-1.5">
+                      <span
+                        class="material-symbols-outlined text-[16px] text-primary"
+                        >sell</span
+                      >Fita de cetim e rótulo
+                    </li>
+                  </ul>
+                </div>
+                <a
+                  href="https://api.whatsapp.com/send?phone=5513997204589&amp;text=Ol%C3%A1!%20Gostaria%20de%20encomendar%20o%20Pote%20de%20B%C3%AAn%C3%A7%C3%A3o%20-%20Petit%20(R%24%2038%2C00)."
+                  rel="noopener noreferrer" target="_blank"
+                  class="mt-space-md w-full py-space-sm px-space-md bg-surface-container hover:bg-primary-container hover:text-on-primary text-on-surface font-label-lg text-label-lg rounded-xl transition-colors duration-300 flex items-center justify-center gap-1"
+                  ><span>Quero este modelo</span
+                  ><span class="material-symbols-outlined text-[16px]"
+                    >chevron_right</span
+                  ></a
+                >
+              </div>
+              <!-- Card 6: Mini Petit -->
+              <div
+                class="bg-surface-container-lowest rounded-3xl p-space-md shadow-sm hover:shadow-lg transition-all duration-300 flex flex-col justify-between"
+              >
+                <div class="space-y-space-sm">
+                  <div
+                    class="aspect-[4/3] rounded-2xl overflow-hidden bg-surface-container relative"
+                  >
+                    <img
+                      class="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
+                      data-alt="Mini Petit glass jar with natural cork stopper and black satin string 100ml filled with 50 scrolled bible passages on aesthetic bedside nightstand"
+                      src="https://lh3.googleusercontent.com/aida-public/AB6AXuDmLeVQMCe2xBx49UmLPPGI7J-5o6fRTqJMlEVbzjI2s9R4pH7hmH80bJCVZ79f28pQuy1pe_aC4cy9lQ4KyhPIN1n92gWhMSWPSkcGn37ga_rkF9DQ5jBmQzi0iuZPyF3JVY1PTRjTscT5PwkBZFCw3RlQgwDDqFR1mxLVP6PKy8c-JFfh9RkgT-eHbik41-68HqrW4ef62x08fi9vjC1KmSUFJb2oVQGENH1NZFo"
+                    />
+                    <span
+                      class="absolute top-3 left-3 bg-surface/90 backdrop-blur-sm px-space-xs py-0.5 rounded-full font-label-sm text-label-sm text-on-surface"
+                      >7,5 × 5,6 cm • 100 ml</span
+                    >
+                  </div>
+                  <div>
+                    <div class="flex items-center justify-between">
+                      <h3
+                        class="font-headline-sm text-headline-sm text-on-surface"
+                      >
+                        Mini Petit
+                      </h3>
+                      <span
+                        class="font-headline-sm text-headline-sm text-primary font-bold"
+                        >R$ 33,00</span
+                      >
+                    </div>
+                    <p
+                      class="font-body-sm text-body-sm text-on-surface-variant mt-1"
+                    >
+                      Uma pequena lembrança que carrega grandes ensinamentos.
+                    </p>
+                  </div>
+                  <ul
+                    class="space-y-1 font-body-sm text-body-sm text-secondary bg-surface-container p-space-sm rounded-xl"
+                  >
+                    <li class="flex items-center gap-1.5">
+                      <span
+                        class="material-symbols-outlined text-[16px] text-primary"
+                        >bookmark</span
+                      >Aprox. 50 versículos
+                    </li>
+                    <li class="flex items-center gap-1.5">
+                      <span
+                        class="material-symbols-outlined text-[16px] text-primary"
+                        >circle</span
+                      >Tampa de rolha natural
+                    </li>
+                    <li class="flex items-center gap-1.5">
+                      <span
+                        class="material-symbols-outlined text-[16px] text-primary"
+                        >sell</span
+                      >Fio acetinado preto e rótulo
+                    </li>
+                  </ul>
+                </div>
+                <a
+                  href="https://api.whatsapp.com/send?phone=5513997204589&amp;text=Ol%C3%A1!%20Gostaria%20de%20encomendar%20o%20Pote%20de%20B%C3%AAn%C3%A7%C3%A3o%20-%20Mini%20Petit%20(R%24%2033%2C00)."
+                  rel="noopener noreferrer" target="_blank"
+                  class="mt-space-md w-full py-space-sm px-space-md bg-surface-container hover:bg-primary-container hover:text-on-primary text-on-surface font-label-lg text-label-lg rounded-xl transition-colors duration-300 flex items-center justify-center gap-1"
+                  ><span>Quero este modelo</span
+                  ><span class="material-symbols-outlined text-[16px]"
+                    >chevron_right</span
+                  ></a
+                >
+              </div>
+              <!-- Card 7: Retrô Petit (Span across full or 1 col) -->
+              <div
+                class="bg-surface-container-lowest rounded-3xl p-space-md shadow-sm hover:shadow-lg transition-all duration-300 flex flex-col justify-between md:col-span-2 lg:col-span-1"
+              >
+                <div class="space-y-space-sm">
+                  <div
+                    class="aspect-[4/3] rounded-2xl overflow-hidden bg-surface-container relative"
+                  >
+                    <img
+                      class="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
+                      data-alt="Retro sweet jar style glass container with metallic lid, 200ml capacity holding 90 rolled prayer scrolls with black cord and tag, vintage editorial lighting"
+                      src="https://lh3.googleusercontent.com/aida-public/AB6AXuADVZL9wWIfPLIcdVxa9W-S3u285kX3wG0REpXRYAcGoGIkuQnsztUA0bgT6OLgtaLMl3VBxX9rJ8_c4NwZMCrR5vI6QcT4-4WeRG1G44UMIl9ROekwinZyAUAo-jJwVGq3R11lFSfAfOPANcOswA2XKPzqDkh30WwoUP-MynFjr4dH9T8VQBuR4fWysH0cXM5wtagE7cqu4mDH7D4JXRlM5_WiH0r46qaQPzplSHE"
+                    />
+                    <span
+                      class="absolute top-3 left-3 bg-surface/90 backdrop-blur-sm px-space-xs py-0.5 rounded-full font-label-sm text-label-sm text-on-surface"
+                      >Estilo Baleiro • 200 ml</span
+                    >
+                  </div>
+                  <div>
+                    <div class="flex items-center justify-between">
+                      <h3
+                        class="font-headline-sm text-headline-sm text-on-surface"
+                      >
+                        Retrô Petit
+                      </h3>
+                      <span
+                        class="font-headline-sm text-headline-sm text-primary font-bold"
+                        >R$ 35,00</span
+                      >
+                    </div>
+                    <p
+                      class="font-body-sm text-body-sm text-on-surface-variant mt-1"
+                    >
+                      Um toque de nostalgia, charme e espiritualidade.
+                    </p>
+                  </div>
+                  <ul
+                    class="space-y-1 font-body-sm text-body-sm text-secondary bg-surface-container p-space-sm rounded-xl"
+                  >
+                    <li class="flex items-center gap-1.5">
+                      <span
+                        class="material-symbols-outlined text-[16px] text-primary"
+                        >bookmark</span
+                      >Aprox. 90 versículos
+                    </li>
+                    <li class="flex items-center gap-1.5">
+                      <span
+                        class="material-symbols-outlined text-[16px] text-primary"
+                        >inventory_2</span
+                      >Vidro estilo baleiro com tampa de metal
+                    </li>
+                    <li class="flex items-center gap-1.5">
+                      <span
+                        class="material-symbols-outlined text-[16px] text-primary"
+                        >sell</span
+                      >Fio acetinado preto e rótulo
+                    </li>
+                  </ul>
+                </div>
+                <a
+                  href="https://api.whatsapp.com/send?phone=5513997204589&amp;text=Ol%C3%A1!%20Gostaria%20de%20encomendar%20o%20Pote%20de%20B%C3%AAn%C3%A7%C3%A3o%20-%20Retr%C3%B4%20Petit%20(R%24%2035%2C00)."
+                  rel="noopener noreferrer" target="_blank"
+                  class="mt-space-md w-full py-space-sm px-space-md bg-surface-container hover:bg-primary-container hover:text-on-primary text-on-surface font-label-lg text-label-lg rounded-xl transition-colors duration-300 flex items-center justify-center gap-1"
+                  ><span>Quero este modelo</span
+                  ><span class="material-symbols-outlined text-[16px]"
+                    >chevron_right</span
+                  ></a
+                >
+              </div>
+            </div>
+            <!-- Bottom Quality Assurance Note -->
+            <div
+              class="mt-space-lg p-space-md bg-surface-container rounded-2xl flex items-center gap-space-sm max-w-4xl mx-auto shadow-sm"
+            >
+              <span
+                class="material-symbols-outlined text-primary-container text-[24px] shrink-0"
+                >check_circle</span
+              >
+              <p class="font-body-sm text-body-sm text-on-surface">
+                <strong>Padrão de Qualidade Orando Senhor:</strong> Todos os
+                modelos da coleção principal acompanham versículos impressos em
+                papel 90g, enrolados individualmente e envolvidos por argolinhas
+                de alumínio douradas.
+              </p>
+            </div>
+          </div>
+        </section>
+        <!-- ========================================== -->
+        <!-- 6. COLEÇÃO ESPECIAL DE NATAL               -->
+        <!-- ========================================== -->
+        <section
+          class="py-space-xl bg-surface-container-high/70 relative"
+          id="natal"
+        >
+          <div
+            class="max-w-7xl mx-auto px-gutter-mobile md:px-gutter lg:px-margin"
+          >
+            <!-- Section Header with subtle festive touch -->
+            <div
+              class="max-w-3xl mx-auto text-center space-y-space-xs mb-space-lg"
+            >
+              <div
+                class="inline-flex items-center gap-1 text-primary-container font-label-sm text-label-sm tracking-widest uppercase font-semibold"
+              >
+                <span class="material-symbols-outlined text-[16px]">star</span>
+                Edição Comemorativa de Fé
+                <span class="material-symbols-outlined text-[16px]">star</span>
+              </div>
+              <h2
+                class="font-headline-lg text-headline-lg text-on-surface uppercase"
+              >
+                Celebre o verdadeiro significado do Natal.
+              </h2>
+              <p
+                class="font-verse-quote text-verse-quote text-secondary italic"
+              >
+                "Neste Natal, presenteie com amor, compartilhe a fé e celebre
+                Jesus."
+              </p>
+              <p
+                class="font-body-md text-body-md text-on-surface-variant max-w-2xl mx-auto"
+              >
+                O Natal é tempo de gratidão, união e esperança. Uma oportunidade
+                de celebrar o nascimento de Jesus e compartilhar com aqueles que
+                amamos a beleza da Palavra de Deus. Conheça nossa coleção
+                especial, criada para tornar essa celebração ainda mais
+                significativa.
+              </p>
+            </div>
+            <!-- 4 Christmas Product Cards -->
+            <div
+              class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-space-md"
+            >
+              <!-- Natal Card 1 -->
+              <div
+                class="bg-surface-container-lowest rounded-3xl p-space-md shadow-sm hover:shadow-lg transition-all duration-300 flex flex-col justify-between"
+              >
+                <div class="space-y-space-xs">
+                  <div
+                    class="aspect-square rounded-2xl overflow-hidden bg-surface-container relative"
+                  >
+                    <img
+                      class="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
+                      data-alt="Clear acrylic Christmas bauble with delicate gold glitter inside containing 40 rolled scripture verses tied with satin ribbon hanging on cozy rustic pine branch"
+                      src="https://lh3.googleusercontent.com/aida-public/AB6AXuDfY0sX20_fl29s8xVQ2MucoknF4e0M1t2Tpr3YR9g0fllMpeEFfq_aA2aEqh3AFbhDrUMf2OYRFZMIC4rK1Gp1LRh60G_Rheq2HcfivENEKQCU_Mz-hYfjfNjK7rj3WSohcf0Zw51WuUOvtpX2-QX7oo0bBAlEVTsoeCnT-yH4WDKlsdsIp3iqTLIgMdjSUQnlVBdvaOwmev32Y-SZGYW6e82irm6cN245Rw0mF-A"
+                    />
+                    <span
+                      class="absolute top-2 right-2 bg-primary-container text-on-primary px-space-xs py-0.5 rounded-full font-label-sm text-label-sm"
+                      >Natal</span
+                    >
+                  </div>
+                  <h3
+                    class="font-headline-sm text-headline-sm text-on-surface mt-2"
+                  >
+                    Bola de Natal
+                  </h3>
+                  <p class="font-body-sm text-body-sm text-on-surface-variant">
+                    Uma decoração que vai além da beleza e carrega mensagens de
+                    fé.
+                  </p>
+                  <div class="text-body-sm text-secondary space-y-0.5 pt-1">
+                    <p>• Aprox. 40 versículos</p>
+                    <p>• Acrílico com glitter e fita de cetim</p>
+                    <p>• Medidas: 6,5 × 6,5 cm</p>
+                  </div>
+                </div>
+                <div class="pt-space-sm">
+                  <div
+                    class="font-headline-sm text-headline-sm text-primary font-bold mb-space-xs"
+                  >
+                    R$ 19,00
+                  </div>
+                  <a
+                    href="https://api.whatsapp.com/send?phone=5513997204589&amp;text=Ol%C3%A1!%20Gostaria%20de%20pedir%20a%20Bola%20de%20Natal%20(R%24%2019%2C00)%20da%20Cole%C3%A7%C3%A3o%20de%20Natal.%20Como%20fa%C3%A7o%3F"
+                    rel="noopener noreferrer" target="_blank"
+                    class="w-full py-space-xs px-space-sm bg-surface-container hover:bg-primary-container hover:text-on-primary text-on-surface font-label-md text-label-md rounded-xl transition-colors duration-300 inline-flex items-center justify-center"
+                    >Quero presentear</a
+                  >
+                </div>
+              </div>
+              <!-- Natal Card 2 -->
+              <div
+                class="bg-surface-container-lowest rounded-3xl p-space-md shadow-sm hover:shadow-lg transition-all duration-300 flex flex-col justify-between"
+              >
+                <div class="space-y-space-xs">
+                  <div
+                    class="aspect-square rounded-2xl overflow-hidden bg-surface-container relative"
+                  >
+                    <img
+                      class="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
+                      data-alt="Star shaped glass Christmas jar with natural cork lid filled with 30 bible verses tied with gold ring and grosgrain ribbon, soft candle light background"
+                      src="https://lh3.googleusercontent.com/aida-public/AB6AXuAk0jJI9JWHIuXuHyFpxjvNr_ASuVC0VqxokE3sYxUmhWf4fKhxMXtmeCTGRDEjvRxsNNIMIn4YKP26nAWJkq1rFD5Lh4CVgJodeGKox8QIxt8lPAN2OnsJlSwKOrPIC_AfZzztDzW5Yx5E2wU--Qm7hsN-x0xuslNwvXh3Bt08cq8YkvpZZPG3Al58ZKa3-kRhRqxJGAf-1EOuUA-Be9XF72--pYdEmcupwKRamy8"
+                    />
+                    <span
+                      class="absolute top-2 right-2 bg-primary-container text-on-primary px-space-xs py-0.5 rounded-full font-label-sm text-label-sm"
+                      >Natal</span
+                    >
+                  </div>
+                  <h3
+                    class="font-headline-sm text-headline-sm text-on-surface mt-2"
+                  >
+                    Estrela
+                  </h3>
+                  <p class="font-body-sm text-body-sm text-on-surface-variant">
+                    Um pequeno símbolo de luz, esperança e fé para a árvore ou
+                    mesa posta.
+                  </p>
+                  <div class="text-body-sm text-secondary space-y-0.5 pt-1">
+                    <p>• Aprox. 30 versículos</p>
+                    <p>• Vidro com rolha • 60 ml</p>
+                    <p>• Altura: 7,5 cm</p>
+                  </div>
+                </div>
+                <div class="pt-space-sm">
+                  <div
+                    class="font-headline-sm text-headline-sm text-primary font-bold mb-space-xs"
+                  >
+                    R$ 25,00
+                  </div>
+                  <a
+                    href="https://api.whatsapp.com/send?phone=5513997204589&amp;text=Ol%C3%A1!%20Gostaria%20de%20pedir%20a%20Estrela%20(R%24%2025%2C00)%20da%20Cole%C3%A7%C3%A3o%20de%20Natal.%20Como%20fa%C3%A7o%3F"
+                    rel="noopener noreferrer" target="_blank"
+                    class="w-full py-space-xs px-space-sm bg-surface-container hover:bg-primary-container hover:text-on-primary text-on-surface font-label-md text-label-md rounded-xl transition-colors duration-300 inline-flex items-center justify-center"
+                    >Quero presentear</a
+                  >
+                </div>
+              </div>
+              <!-- Natal Card 3 -->
+              <div
+                class="bg-surface-container-lowest rounded-3xl p-space-md shadow-sm hover:shadow-lg transition-all duration-300 flex flex-col justify-between"
+              >
+                <div class="space-y-space-xs">
+                  <div
+                    class="aspect-square rounded-2xl overflow-hidden bg-surface-container relative"
+                  >
+                    <img
+                      class="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
+                      data-alt="Mini Gold potiche decorated jar with golden tassel and golden letter charm for Christmas blessings with 50 rolled bible passages, elegant warm festive interior"
+                      src="https://lh3.googleusercontent.com/aida-public/AB6AXuBiDI3A3Zxd3Gj81-cSYsWW31hUNvSHUtTHQXGliToWFB93GgfIautRqyPvPsQfdTFVP5-hi1RZlTK_1aBiK5RnSlKP2bFTCwvDldA7EOzjGX7BiqREG67WpnebSnUB21Bq6pabCHAqTPPC1heppZHgw8bhTJWlQj67iuhvJHKcxuOWCkbIzMx1EJiEBVpX4XxP0nZ7UkT_Lupkb2jempNZ-FEGj3nDzdLwrblfowk"
+                    />
+                    <span
+                      class="absolute top-2 right-2 bg-primary-container text-on-primary px-space-xs py-0.5 rounded-full font-label-sm text-label-sm"
+                      >Natal</span
+                    >
+                  </div>
+                  <h3
+                    class="font-headline-sm text-headline-sm text-on-surface mt-2"
+                  >
+                    Mini Potiche Gold
+                  </h3>
+                  <p class="font-body-sm text-body-sm text-on-surface-variant">
+                    O brilho e a delicadeza do Natal em um presente especial.
+                  </p>
+                  <div class="text-body-sm text-secondary space-y-0.5 pt-1">
+                    <p>• Aprox. 50 versículos</p>
+                    <p>• Tassel &amp; letra dourada</p>
+                    <p>• Medidas: 10 × 6,5 cm</p>
+                  </div>
+                </div>
+                <div class="pt-space-sm">
+                  <div
+                    class="font-headline-sm text-headline-sm text-primary font-bold mb-space-xs"
+                  >
+                    R$ 40,00
+                  </div>
+                  <a
+                    href="https://api.whatsapp.com/send?phone=5513997204589&amp;text=Ol%C3%A1!%20Gostaria%20de%20pedir%20o%20Mini%20Potiche%20Gold%20(R%24%2040%2C00)%20da%20Cole%C3%A7%C3%A3o%20de%20Natal.%20Como%20fa%C3%A7o%3F"
+                    rel="noopener noreferrer" target="_blank"
+                    class="w-full py-space-xs px-space-sm bg-surface-container hover:bg-primary-container hover:text-on-primary text-on-surface font-label-md text-label-md rounded-xl transition-colors duration-300 inline-flex items-center justify-center"
+                    >Quero presentear</a
+                  >
+                </div>
+              </div>
+              <!-- Natal Card 4 -->
+              <div
+                class="bg-surface-container-lowest rounded-3xl p-space-md shadow-sm hover:shadow-lg transition-all duration-300 flex flex-col justify-between"
+              >
+                <div class="space-y-space-xs">
+                  <div
+                    class="aspect-square rounded-2xl overflow-hidden bg-surface-container relative"
+                  >
+                    <img
+                      class="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
+                      data-alt="Charming decorated small tin container with faith scriptures for Christmas souvenirs, rustic and cute devotional gift box on linen napkin"
+                      src="https://lh3.googleusercontent.com/aida-public/AB6AXuDgQvbiUluqN7hR2SX7ZzSbs4-XV9LE06uSyhQw0Eul7FTnENQ_X-j_sAUAvdbghfpALGMbMFUP7Ej9G-Yt4h-x4n-M2ibRs5sPcKjkLvkAJlQwEw15g_RlH3tIsi_OHyvJyItvdxlWp0LEl4sq8i7bbUi3zGx-yWuPGJOVhO7CsgG-CkXdMixL3PlbAwUZOolHVNDOtCrj_eJRYWBHjqJOhnjosdnCYw5YyZuYVMo"
+                    />
+                    <span
+                      class="absolute top-2 right-2 bg-primary-container text-on-primary px-space-xs py-0.5 rounded-full font-label-sm text-label-sm"
+                      >Natal</span
+                    >
+                  </div>
+                  <h3
+                    class="font-headline-sm text-headline-sm text-on-surface mt-2"
+                  >
+                    Mimo Natalino
+                  </h3>
+                  <p class="font-body-sm text-body-sm text-on-surface-variant">
+                    Uma lembrança encantadora para compartilhar a Palavra de
+                    Deus.
+                  </p>
+                  <div class="text-body-sm text-secondary space-y-0.5 pt-1">
+                    <p>• Aprox. 45 versículos</p>
+                    <p>• Pote de ferro decorado</p>
+                    <p>• Peso leve: aprox. 62 g</p>
+                  </div>
+                </div>
+                <div class="pt-space-sm">
+                  <div
+                    class="font-headline-sm text-headline-sm text-primary font-bold mb-space-xs"
+                  >
+                    R$ 24,00
+                  </div>
+                  <a
+                    href="https://api.whatsapp.com/send?phone=5513997204589&amp;text=Ol%C3%A1!%20Gostaria%20de%20pedir%20o%20Mimo%20Natalino%20(R%24%2024%2C00)%20da%20Cole%C3%A7%C3%A3o%20de%20Natal.%20Como%20fa%C3%A7o%3F"
+                    rel="noopener noreferrer" target="_blank"
+                    class="w-full py-space-xs px-space-sm bg-surface-container hover:bg-primary-container hover:text-on-primary text-on-surface font-label-md text-label-md rounded-xl transition-colors duration-300 inline-flex items-center justify-center"
+                    >Quero presentear</a
+                  >
+                </div>
+              </div>
+            </div>
+            <!-- Festive Callout Quote and Catalog CTA -->
+          </div>
+        </section>
+        <!-- ========================================== -->
+        <!-- 7. PERSONALIZE SUA EXPERIÊNCIA             -->
+        <!-- ========================================== -->
+        <section class="py-space-xl">
+          <div
+            class="max-w-7xl mx-auto px-gutter-mobile md:px-gutter lg:px-margin"
+          >
+            <!-- Section Header -->
+            <div
+              class="max-w-2xl mx-auto text-center space-y-space-xs mb-space-lg"
+            >
+              <span
+                class="font-label-sm text-label-sm tracking-widest text-primary uppercase font-semibold"
+                >Feito para Você</span
+              >
+              <h2 class="font-headline-lg text-headline-lg text-on-surface">
+                Cada caminhada de fé é única.
+              </h2>
+              <p class="font-body-md text-body-md text-on-surface-variant">
+                Por isso, disponibilizamos opções de mensagens que tornam seu
+                Pote de Bênção ainda mais especial e alinhado ao seu momento.
+              </p>
+            </div>
+            <!-- 3 Feature Cards -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-space-md">
+              <!-- Feature 1 -->
+              <div
+                class="bg-surface-container p-space-lg rounded-3xl space-y-space-sm shadow-sm hover:shadow-md transition-shadow"
+              >
+                <div
+                  class="w-12 h-12 rounded-2xl bg-surface-container-lowest flex items-center justify-center text-primary"
+                >
+                  <span class="material-symbols-outlined text-[28px]"
+                    >library_books</span
+                  >
+                </div>
+                <h3 class="font-headline-sm text-headline-sm text-on-surface">
+                  Mensagens dos Salmos
+                </h3>
+                <p class="font-body-md text-body-md text-on-surface-variant">
+                  Versículos exclusivamente do livro de Salmos com argolinhas
+                  prateadas. Palavras de louvor, confiança e renovação
+                  espiritual para orações diárias.
+                </p>
+                <div class="pt-space-xs">
+                  <span
+                    class="inline-flex items-center gap-1 font-label-sm text-label-sm text-primary font-semibold"
+                  >
+                    <span class="material-symbols-outlined text-[14px]"
+                      >tune</span
+                    >
+                    Argolinhas Prateadas
+                  </span>
+                </div>
+              </div>
+              <!-- Feature 2 -->
+              <div
+                class="bg-surface-container p-space-lg rounded-3xl space-y-space-sm shadow-sm hover:shadow-md transition-shadow"
+              >
+                <div
+                  class="w-12 h-12 rounded-2xl bg-surface-container-lowest flex items-center justify-center text-primary"
+                >
+                  <span class="material-symbols-outlined text-[28px]"
+                    >text_fields</span
+                  >
+                </div>
+                <h3 class="font-headline-sm text-headline-sm text-on-surface">
+                  Letras Maiores
+                </h3>
+                <p class="font-body-md text-body-md text-on-surface-variant">
+                  Uma edição pensada para leitura mais confortável, nítida e
+                  acessível da Palavra de Deus, ideal para presentear pais, avós
+                  ou pessoas com vista cansada.
+                </p>
+                <div class="pt-space-xs">
+                  <span
+                    class="inline-flex items-center gap-1 font-label-sm text-label-sm text-primary font-semibold"
+                  >
+                    <span class="material-symbols-outlined text-[14px]"
+                      >visibility</span
+                    >
+                    Conforto Visual
+                  </span>
+                </div>
+              </div>
+              <!-- Feature 3 -->
+              <div
+                class="bg-surface-container p-space-lg rounded-3xl space-y-space-sm shadow-sm hover:shadow-md transition-shadow"
+              >
+                <div
+                  class="w-12 h-12 rounded-2xl bg-surface-container-lowest flex items-center justify-center text-primary"
+                >
+                  <span class="material-symbols-outlined text-[28px]"
+                    >autorenew</span
+                  >
+                </div>
+                <h3 class="font-headline-sm text-headline-sm text-on-surface">
+                  Refil de Bênção
+                </h3>
+                <p class="font-body-md text-body-md text-on-surface-variant">
+                  Já possui seu pote? Renove as mensagens com novos versículos
+                  para continuar cultivando e nutrindo seus momentos diários de
+                  oração e gratidão.
+                </p>
+                <div class="pt-space-xs">
+                  <span
+                    class="inline-flex items-center gap-1 font-label-sm text-label-sm text-primary font-semibold"
+                  >
+                    <span class="material-symbols-outlined text-[14px]"
+                      >inventory</span
+                    >
+                    50 ou 100 Versículos
+                  </span>
+                </div>
+              </div>
+            </div>
+            <div class="text-center mt-space-lg">
+              <a
+                class="inline-flex items-center gap-space-xs px-space-lg py-space-sm bg-surface-container-highest text-on-surface font-label-lg text-label-lg rounded-xl shadow-sm hover:bg-primary-container hover:text-on-primary transition-all duration-300"
+                href="#contato"
+              >
+                <span class="material-symbols-outlined text-[18px]">brush</span>
+                <span>Consulte as opções de personalização</span>
+              </a>
+            </div>
+          </div>
+        </section>
+        <!-- ========================================== -->
+        <!-- 8. COMPLEMENTOS & MIMOS                    -->
+        <!-- ========================================== -->
+        <section
+          class="py-space-xl bg-surface-container-low/50"
+          id="complementos"
+        >
+          <div
+            class="max-w-7xl mx-auto px-gutter-mobile md:px-gutter lg:px-margin"
+          >
+            <!-- Section Header -->
+            <div
+              class="max-w-3xl mx-auto text-center space-y-space-xs mb-space-lg"
+            >
+              <span
+                class="font-label-sm text-label-sm tracking-widest text-primary uppercase font-semibold"
+                >Decoração &amp; Cuidado</span
+              >
+              <h2 class="font-headline-lg text-headline-lg text-on-surface">
+                Deixe seu cantinho de fé ainda mais especial.
+              </h2>
+              <p class="font-body-md text-body-md text-on-surface-variant">
+                Pequenos detalhes fazem toda a diferença. Conheça nossos
+                complementos e crie um ambiente que transmita delicadeza,
+                acolhimento e espiritualidade.
+              </p>
+            </div>
+            <!-- Complement Cards Grid -->
+            <div
+              class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-space-md"
+            >
+              <!-- Comp 1 -->
+              <div
+                class="bg-surface-container-lowest p-space-md rounded-2xl shadow-sm hover:shadow-md transition-all flex flex-col justify-between"
+              >
+                <div class="space-y-space-xs">
+                  <div
+                    class="aspect-square rounded-xl overflow-hidden bg-surface-container"
+                  >
+                    <img
+                      class="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
+                      data-alt="Small white plaster decorative vase with delicate artificial green eucalyptus foliage on wooden nightstand"
+                      src="https://lh3.googleusercontent.com/aida/ALJJyrDnalrfXkUWn_52t-sQrGia4Sa_mXNeglJSnS6mMQbzuAxfZyW30vmbOzhsHtoAeGqoqU1hII4dmjJfsPCCid0URtJPIpveCETUN9kU0mloQXjcMx6ugjiEYCiCdm9RnKoYIrg-Q9QRfK7YL7fU0RukYQKBUvVFLn7lwZ5InqxAogigrAHOKt_enW-f_xRZeXvflSeFAeKg4lvSzZ4sQrFeHdRvJBgJlqo2X23lBslr"
+                    />
+                  </div>
+                  <h4
+                    class="font-headline-sm text-headline-sm text-on-surface pt-1"
+                  >
+                    Vaso Folhagem
+                  </h4>
+                  <p class="font-body-sm text-body-sm text-on-surface-variant">
+                    Vaso em gesso branco trabalhado com folhagem artificial
+                    delicada.
+                  </p>
+                </div>
+                <div class="pt-space-sm flex items-center justify-between">
+                  <span
+                    class="font-label-lg text-label-lg font-bold text-primary"
+                    >R$ 16,00</span
+                  >
+                  <a
+                    href="https://api.whatsapp.com/send?phone=5513997204589&amp;text=Ol%C3%A1!%20Gostaria%20de%20adquirir%20o%20Vaso%20Folhagem%20(R%24%2016%2C00).%20Como%20posso%20prosseguir%3F"
+                    rel="noopener noreferrer" target="_blank"
+                    class="p-1.5 rounded-lg bg-surface-container hover:bg-primary-container hover:text-on-primary transition-colors inline-flex items-center justify-center"
+                    ><span class="material-symbols-outlined text-[18px]"
+                      >chat</span
+                    ></a
+                  >
+                </div>
+              </div>
+              <!-- Comp 2 -->
+              <div
+                class="bg-surface-container-lowest p-space-md rounded-2xl shadow-sm hover:shadow-md transition-all flex flex-col justify-between"
+              >
+                <div class="space-y-space-xs">
+                  <div
+                    class="aspect-square rounded-xl overflow-hidden bg-surface-container"
+                  >
+                    <img
+                      class="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
+                      data-alt="White artisan plaster vase with delicate artificial beige and cream dried flowers on a cozy table setup"
+                      src="https://lh3.googleusercontent.com/aida/ALJJyrAoICW70EBc0NQ2JJukNrYtVNbc3kRR0LyQ4mC1v9ntkb5dFkmOJmX5aUkUPimS7dtjtruaD6sMqM_fGhRWbOGFMw90DVeDl44g7KBrNf1ukV7aRzpTiAFOR_49tW3dpZsXcD_78qLAAe-rAAxOaaf9jy9RYVEUWNavWmGc95LDRFWV5wwFiCs5-Kw1PsFfdTDNN4rHypLbnpYyIPiSA8S23EJWoQg_2uYk_o-gblhy"
+                    />
+                  </div>
+                  <h4
+                    class="font-headline-sm text-headline-sm text-on-surface pt-1"
+                  >
+                    Vaso Flores
+                  </h4>
+                  <p class="font-body-sm text-body-sm text-on-surface-variant">
+                    Uma composição delicada e graciosa com flores artificiais
+                    florais suaves.
+                  </p>
+                </div>
+                <div class="pt-space-sm flex items-center justify-between">
+                  <span
+                    class="font-label-lg text-label-lg font-bold text-primary"
+                    >R$ 19,00</span
+                  >
+                  <a
+                    href="https://api.whatsapp.com/send?phone=5513997204589&amp;text=Ol%C3%A1!%20Gostaria%20de%20adquirir%20o%20Vaso%20Flores%20(R%24%2019%2C00).%20Como%20posso%20prosseguir%3F"
+                    rel="noopener noreferrer" target="_blank"
+                    class="p-1.5 rounded-lg bg-surface-container hover:bg-primary-container hover:text-on-primary transition-colors inline-flex items-center justify-center"
+                    ><span class="material-symbols-outlined text-[18px]"
+                      >chat</span
+                    ></a
+                  >
+                </div>
+              </div>
+              <!-- Comp 3 -->
+              <div
+                class="bg-surface-container-lowest p-space-md rounded-2xl shadow-sm hover:shadow-md transition-all flex flex-col justify-between"
+              >
+                <div class="space-y-space-xs">
+                  <div
+                    class="aspect-square rounded-xl overflow-hidden bg-surface-container"
+                  >
+                    <img
+                      class="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
+                      data-alt="Medium size minimalist white decorative plaster vase with foliage for bedside prayer corner"
+                      src="https://lh3.googleusercontent.com/aida/ALJJyrDnalrfXkUWn_52t-sQrGia4Sa_mXNeglJSnS6mMQbzuAxfZyW30vmbOzhsHtoAeGqoqU1hII4dmjJfsPCCid0URtJPIpveCETUN9kU0mloQXjcMx6ugjiEYCiCdm9RnKoYIrg-Q9QRfK7YL7fU0RukYQKBUvVFLn7lwZ5InqxAogigrAHOKt_enW-f_xRZeXvflSeFAeKg4lvSzZ4sQrFeHdRvJBgJlqo2X23lBslr"
+                    />
+                  </div>
+                  <h4
+                    class="font-headline-sm text-headline-sm text-on-surface pt-1"
+                  >
+                    Vaso M — Folhagem
+                  </h4>
+                  <p class="font-body-sm text-body-sm text-on-surface-variant">
+                    Opção compacta ideal para complementar pequenos espaços e
+                    mesas de cabeceira.
+                  </p>
+                </div>
+                <div class="pt-space-sm flex items-center justify-between">
+                  <span
+                    class="font-label-lg text-label-lg font-bold text-primary"
+                    >R$ 14,00</span
+                  >
+                  <a
+                    href="https://api.whatsapp.com/send?phone=5513997204589&amp;text=Ol%C3%A1!%20Gostaria%20de%20adquirir%20o%20Vaso%20M%20%E2%80%94%20Folhagem%20(R%24%2014%2C00).%20Como%20posso%20prosseguir%3F"
+                    rel="noopener noreferrer" target="_blank"
+                    class="p-1.5 rounded-lg bg-surface-container hover:bg-primary-container hover:text-on-primary transition-colors inline-flex items-center justify-center"
+                    ><span class="material-symbols-outlined text-[18px]"
+                      >chat</span
+                    ></a
+                  >
+                </div>
+              </div>
+              <!-- Comp 4 -->
+              <div
+                class="bg-surface-container-lowest p-space-md rounded-2xl shadow-sm hover:shadow-md transition-all flex flex-col justify-between"
+              >
+                <div class="space-y-space-xs">
+                  <div
+                    class="aspect-square rounded-xl overflow-hidden bg-surface-container"
+                  >
+                    <img
+                      class="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
+                      data-alt="Medium size artisan plaster vase with petite neutral flowers, cute Christian home decor item"
+                      src="https://lh3.googleusercontent.com/aida/ALJJyrAoICW70EBc0NQ2JJukNrYtVNbc3kRR0LyQ4mC1v9ntkb5dFkmOJmX5aUkUPimS7dtjtruaD6sMqM_fGhRWbOGFMw90DVeDl44g7KBrNf1ukV7aRzpTiAFOR_49tW3dpZsXcD_78qLAAe-rAAxOaaf9jy9RYVEUWNavWmGc95LDRFWV5wwFiCs5-Kw1PsFfdTDNN4rHypLbnpYyIPiSA8S23EJWoQg_2uYk_o-gblhy"
+                    />
+                  </div>
+                  <h4
+                    class="font-headline-sm text-headline-sm text-on-surface pt-1"
+                  >
+                    Vaso M — Flores
+                  </h4>
+                  <p class="font-body-sm text-body-sm text-on-surface-variant">
+                    Delicadeza e charme concentrados em uma versão menor para
+                    seu altar.
+                  </p>
+                </div>
+                <div class="pt-space-sm flex items-center justify-between">
+                  <span
+                    class="font-label-lg text-label-lg font-bold text-primary"
+                    >R$ 17,00</span
+                  >
+                  <a
+                    href="https://api.whatsapp.com/send?phone=5513997204589&amp;text=Ol%C3%A1!%20Gostaria%20de%20adquirir%20o%20Vaso%20M%20%E2%80%94%20Flores%20(R%24%2017%2C00).%20Como%20posso%20prosseguir%3F"
+                    rel="noopener noreferrer" target="_blank"
+                    class="p-1.5 rounded-lg bg-surface-container hover:bg-primary-container hover:text-on-primary transition-colors inline-flex items-center justify-center"
+                    ><span class="material-symbols-outlined text-[18px]"
+                      >chat</span
+                    ></a
+                  >
+                </div>
+              </div>
+              <!-- Comp 5 -->
+              <div
+                class="bg-surface-container-lowest p-space-md rounded-2xl shadow-sm hover:shadow-md transition-all flex flex-col justify-between"
+              >
+                <div class="space-y-space-xs">
+                  <div
+                    class="aspect-square rounded-xl overflow-hidden bg-surface-container"
+                  >
+                    <img
+                      class="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
+                      data-alt="Small oval natural pinewood tray 16.5x8 cm holding a small candle and glass jar of blessings, warm cozy decor"
+                      src="https://lh3.googleusercontent.com/aida/ALJJyrBnkZcexvOpIi98Jn4Hcvin_9qND2haOBOFYV4DwLXt8QwNTth2nw50h5tGrWOXaZQ9LobZux73uNekT0kGhqiPVpA2bZrdMQwMXMSyb260EPp5hNmeWHLHRbmf8F-sImE8WFO9BxskCBzcjUxgPT1Ize50HOpChzcA9zXWvHVGqCR6paXUKmfR24YZNYsXsY9ugy-yCPbpNN08xLuaA9xQk2jx9VyDWho8oIf0qWjJ"
+                    />
+                  </div>
+                  <h4
+                    class="font-headline-sm text-headline-sm text-on-surface pt-1"
+                  >
+                    Bandeja P
+                  </h4>
+                  <p class="font-body-sm text-body-sm text-on-surface-variant">
+                    Bandeja oval em madeira pinus maciça, medidas: 16,5 × 8 cm.
+                  </p>
+                </div>
+                <div class="pt-space-sm flex items-center justify-between">
+                  <span
+                    class="font-label-lg text-label-lg font-bold text-primary"
+                    >R$ 10,00</span
+                  >
+                  <a
+                    href="https://api.whatsapp.com/send?phone=5513997204589&amp;text=Ol%C3%A1!%20Gostaria%20de%20adquirir%20a%20Bandeja%20P%20Oval%20Pinus%20(R%24%2010%2C00).%20Como%20posso%20prosseguir%3F"
+                    rel="noopener noreferrer" target="_blank"
+                    class="p-1.5 rounded-lg bg-surface-container hover:bg-primary-container hover:text-on-primary transition-colors inline-flex items-center justify-center"
+                    ><span class="material-symbols-outlined text-[18px]"
+                      >chat</span
+                    ></a
+                  >
+                </div>
+              </div>
+              <!-- Comp 6 -->
+              <div
+                class="bg-surface-container-lowest p-space-md rounded-2xl shadow-sm hover:shadow-md transition-all flex flex-col justify-between"
+              >
+                <div class="space-y-space-xs">
+                  <div
+                    class="aspect-square rounded-xl overflow-hidden bg-surface-container"
+                  >
+                    <img
+                      class="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
+                      data-alt="Rectangular natural pinewood tray 18x10 cm displaying devotional jar and dried floral arrangement on linen tabletop"
+                      src="https://lh3.googleusercontent.com/aida/ALJJyrBnkZcexvOpIi98Jn4Hcvin_9qND2haOBOFYV4DwLXt8QwNTth2nw50h5tGrWOXaZQ9LobZux73uNekT0kGhqiPVpA2bZrdMQwMXMSyb260EPp5hNmeWHLHRbmf8F-sImE8WFO9BxskCBzcjUxgPT1Ize50HOpChzcA9zXWvHVGqCR6paXUKmfR24YZNYsXsY9ugy-yCPbpNN08xLuaA9xQk2jx9VyDWho8oIf0qWjJ"
+                    />
+                  </div>
+                  <h4
+                    class="font-headline-sm text-headline-sm text-on-surface pt-1"
+                  >
+                    Bandeja M
+                  </h4>
+                  <p class="font-body-sm text-body-sm text-on-surface-variant">
+                    Bandeja retangular em madeira pinus, medidas: 18 × 10 cm.
+                  </p>
+                </div>
+                <div class="pt-space-sm flex items-center justify-between">
+                  <span
+                    class="font-label-lg text-label-lg font-bold text-primary"
+                    >R$ 14,00</span
+                  >
+                  <a
+                    href="https://api.whatsapp.com/send?phone=5513997204589&amp;text=Ol%C3%A1!%20Gostaria%20de%20adquirir%20a%20Bandeja%20M%20Retangular%20Pinus%20(R%24%2014%2C00).%20Como%20posso%20prosseguir%3F"
+                    rel="noopener noreferrer" target="_blank"
+                    class="p-1.5 rounded-lg bg-surface-container hover:bg-primary-container hover:text-on-primary transition-colors inline-flex items-center justify-center"
+                    ><span class="material-symbols-outlined text-[18px]"
+                      >chat</span
+                    ></a
+                  >
+                </div>
+              </div>
+              <!-- Comp 7: Refis (Spans 2 cols on lg) -->
+              <div
+                class="bg-surface-container-lowest p-space-md rounded-2xl shadow-sm hover:shadow-md transition-all flex flex-col justify-between sm:col-span-2"
+              >
+                <div class="space-y-space-xs">
+                  <div
+                    class="aspect-[2/1] rounded-xl overflow-hidden bg-surface-container"
+                  >
+                    <img
+                      class="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
+                      data-alt="Refill packets of rolled Bible verse scrolls in metallic gold and silver envelopes with delicate ties, Christian devotional accessories"
+                      src="https://lh3.googleusercontent.com/aida/ALJJyrBXEjlwX_s3LM7mC6NiTkCAaTCX3lap-0yHgn4enb5Fpwg_jnawWT09b6ov9OiG9zp1uM_J9Yk5IaaVzIcvFJFDh7Zn1NDjJgzvo5EewSu1oCN1AwZskFnXBcXV6iWjO_E_UPZFLrzmfunkg3PYUSxR12C2VvdyhHGDNLdePFnOWajxJVW8sx9E6njFeUsyrx9d3qszHe326VFD1a7c9vkuMe2PvhFOqJ2rLM5ChDai"
+                    />
+                  </div>
+                  <h4
+                    class="font-headline-sm text-headline-sm text-on-surface pt-1"
+                  >
+                    Refil de Bênção (Versículos Extras)
+                  </h4>
+                  <p class="font-body-sm text-body-sm text-on-surface-variant">
+                    Embalagem especial dourada ou prateada com versículos
+                    enrolados e argolinhas de alumínio. Disponível em 50
+                    versículos por R$ 14,00 ou 100 versículos por R$ 28,00.
+                  </p>
+                </div>
+                <div
+                  class="pt-space-sm flex flex-wrap items-center justify-between gap-space-xs"
+                >
+                  <div class="flex items-center gap-space-sm">
+                    <span
+                      class="font-label-lg text-label-lg font-bold text-primary"
+                      >50 un: R$ 14,00</span
+                    >
+                    <span class="text-outline-variant">•</span>
+                    <span
+                      class="font-label-lg text-label-lg font-bold text-primary"
+                      >100 un: R$ 28,00</span
+                    >
+                  </div>
+                  <a
+                    href="https://api.whatsapp.com/send?phone=5513997204589&amp;text=Ol%C3%A1!%20Gostaria%20de%20adquirir%20o%20Refil%20de%20B%C3%AAn%C3%A7%C3%A3o%20(Vers%C3%ADculos%20Extras).%20Poderia%20me%20passar%20as%20informa%C3%A7%C3%B5es%20de%2050%20ou%20100%20vers%C3%ADculos%3F"
+                    rel="noopener noreferrer" target="_blank"
+                    class="px-space-md py-1.5 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md hover:bg-primary transition-colors inline-flex items-center justify-center"
+                    >Incluir Refil</a
+                  >
+                </div>
+              </div>
+            </div>
+            <!-- Action -->
+            <div class="text-center mt-space-lg">
+              <a
+                class="inline-flex items-center gap-space-xs px-space-lg py-space-sm bg-primary-container text-on-primary font-label-lg text-label-lg rounded-xl shadow hover:bg-primary transition-all duration-300"
+                href="#contato"
+              >
+                <span class="material-symbols-outlined text-[18px]"
+                  >palette</span
+                >
+                <span>Monte sua composição</span>
+              </a>
+            </div>
+          </div>
+        </section>
+        <!-- ========================================== -->
+        <!-- 9. PRESENTEIE COM PROPÓSITO                -->
+        <!-- ========================================== -->
+        <section class="py-space-xl">
+          <div
+            class="max-w-7xl mx-auto px-gutter-mobile md:px-gutter lg:px-margin"
+          >
+            <div
+              class="max-w-3xl mx-auto text-center space-y-space-xs mb-space-lg"
+            >
+              <span
+                class="font-label-sm text-label-sm tracking-widest text-primary uppercase font-semibold"
+                >Gesto de Amor</span
+              >
+              <h2 class="font-headline-lg text-headline-lg text-on-surface">
+                Alguns presentes encantam os olhos. Outros também tocam o
+                coração.
+              </h2>
+              <p class="font-body-md text-body-md text-on-surface-variant">
+                Demonstrar amor pode ser tão simples quanto compartilhar uma
+                palavra de esperança. Os Potes de Bênção são presentes especiais
+                para diferentes pessoas, ambientes e momentos da vida.
+              </p>
+            </div>
+            <!-- 4 Pillars -->
+            <div
+              class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-md"
+            >
+              <!-- 1 -->
+              <div
+                class="bg-surface-container p-space-lg rounded-3xl space-y-space-sm shadow-sm"
+              >
+                <span
+                  class="material-symbols-outlined text-primary-container text-[36px]"
+                  >volunteer_activism</span
+                >
+                <h3 class="font-headline-sm text-headline-sm text-on-surface">
+                  Para quem você ama
+                </h3>
+                <p class="font-body-sm text-body-sm text-on-surface-variant">
+                  Surpreenda familiares, amigos e pessoas queridas com um
+                  presente artesanal que carrega afeto e significado eterno.
+                </p>
+              </div>
+              <!-- 2 -->
+              <div
+                class="bg-surface-container p-space-lg rounded-3xl space-y-space-sm shadow-sm"
+              >
+                <span
+                  class="material-symbols-outlined text-primary-container text-[36px]"
+                  >calendar_today</span
+                >
+                <h3 class="font-headline-sm text-headline-sm text-on-surface">
+                  Para sua rotina
+                </h3>
+                <p class="font-body-sm text-body-sm text-on-surface-variant">
+                  Tenha sempre por perto na sala, mesa de trabalho ou mesa de
+                  cabeceira um convite diário à reflexão, à oração matinal e à
+                  gratidão.
+                </p>
+              </div>
+              <!-- 3 -->
+              <div
+                class="bg-surface-container p-space-lg rounded-3xl space-y-space-sm shadow-sm"
+              >
+                <span
+                  class="material-symbols-outlined text-primary-container text-[36px]"
+                  >storefront</span
+                >
+                <h3 class="font-headline-sm text-headline-sm text-on-surface">
+                  Para ambientes especiais
+                </h3>
+                <p class="font-body-sm text-body-sm text-on-surface-variant">
+                  Leve a Palavra de Deus para sua casa, escritório, consultório,
+                  clínica ou recepção, abençoando a todos que visitam.
+                </p>
+              </div>
+              <!-- 4 -->
+              <div
+                class="bg-surface-container p-space-lg rounded-3xl space-y-space-sm shadow-sm"
+              >
+                <span
+                  class="material-symbols-outlined text-primary-container text-[36px]"
+                  >celebration</span
+                >
+                <h3 class="font-headline-sm text-headline-sm text-on-surface">
+                  Para celebrar momentos
+                </h3>
+                <p class="font-body-sm text-body-sm text-on-surface-variant">
+                  Uma escolha especial para aniversários, batizados, Natal,
+                  encontros cristãos de mulheres e celebrações marcantes.
+                </p>
+              </div>
+            </div>
+            <!-- Slogan Callout -->
+            <div class="mt-space-lg text-center space-y-space-sm">
+              <p
+                class="font-verse-quote text-verse-quote text-secondary italic font-normal"
+              >
+                "Porque presentear também é uma forma de compartilhar a fé."
+              </p>
+              <div>
+                <a
+                  class="inline-flex items-center gap-space-xs px-space-lg py-space-sm bg-primary-container text-on-primary font-label-lg text-label-lg rounded-xl shadow hover:bg-primary transition-all duration-300"
+                  href="#nossos-potes"
+                >
+                  <span>Escolha seu presente</span>
+                  <span class="material-symbols-outlined text-[18px]"
+                    >card_giftcard</span
+                  >
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- ========================================== -->
+        <!-- 10. SOBRE A ORANDO SENHOR                  -->
+        <!-- ========================================== -->
+        <section class="py-space-xl bg-surface-container-low/70" id="sobre-nos">
+          <div
+            class="max-w-7xl mx-auto px-gutter-mobile md:px-gutter lg:px-margin"
+          >
+            <div
+              class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-center"
+            >
+              <!-- Portrait Column -->
+              <div class="lg:col-span-5">
+                <div class="relative max-w-md mx-auto">
+                  <div
+                    class="absolute -top-4 -left-4 w-full h-full bg-secondary-container/60 rounded-3xl -z-10"
+                  ></div>
+                  <div
+                    class="bg-surface-container-lowest p-space-sm rounded-3xl shadow-xl"
+                  >
+                    <img
+                      alt="Stela, artesã e criadora da ORANDO SENHOR"
+                      class="w-full aspect-square object-cover rounded-2xl"
+                      src="https://lh3.googleusercontent.com/aida-public/AB6AXuCRbwOE4BOzIHuIE6n9z5v9MPKjoPvsU2-5A4OJC5HDmb9SXmCqXuMtHcgCd-G3GpDaYVGKnDep11rHGY5w9VsbAPG1Ae2QdkQGhoqAMPktnBrdJIWeLCfOE7m24oEOtC_Ckdqi3IgggR9T6F1SDhDv3xifVx97LzvqhwHT7LsLevrb_kKtdDx_IXPQQGcVlwR5WhnuOPz-UopS0aeBZjawZBoimU0pKaE-cMpLUGM"
+                    />
+                    <div
+                      class="pt-space-sm pb-space-xs px-space-xs text-center"
+                    >
+                      <h4
+                        class="font-headline-sm text-headline-sm text-on-surface"
+                      >
+                        Stela
+                      </h4>
+                      <p
+                        class="font-body-sm text-body-sm text-primary font-medium"
+                      >
+                        Criadora da ORANDO SENHOR
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- Storytelling Column -->
+              <div class="lg:col-span-7 space-y-space-md">
+                <div class="space-y-space-xs">
+                  <span
+                    class="font-label-sm text-label-sm tracking-widest text-primary uppercase font-semibold"
+                    >Nossa História</span
+                  >
+                  <h2 class="font-headline-lg text-headline-lg text-on-surface">
+                    Da necessidade de recomeçar nasceu um propósito.
+                  </h2>
+                </div>
+                <div
+                  class="space-y-space-sm font-body-md text-body-md text-on-surface-variant"
+                >
+                  <p>
+                    <strong>Olá, eu sou a Stela!</strong> Sou decoradora,
+                    artesã, mãe, esposa, cristã e criadora da
+                    <em>ORANDO SENHOR</em>.
+                  </p>
+                  <p>
+                    Durante alguns anos, trabalhei com decoração de festas,
+                    dedicando meu tempo e carinho à criação de momentos
+                    especiais. Porém, após enfrentar problemas de saúde,
+                    precisei mudar meus caminhos e me reinventar.
+                  </p>
+                  <p>
+                    Dediquei-me a pesquisas e estudos, buscando uma nova maneira
+                    de trabalhar com propósito. Foi então que surgiu a ideia do
+                    Pote de Bênção: levar a Palavra de Deus através de
+                    mensagens.
+                  </p>
+                  <p>
+                    Desde então, cada detalhe é pensado com muito amor, carinho
+                    e fé. Da escolha dos potes à preparação dos versículos e
+                    embalagens, tudo é feito artesanalmente, buscando transmitir
+                    um pouco daquilo em que acredito.
+                  </p>
+                  <p>
+                    A ORANDO SENHOR nasceu do meu recomeço e do desejo de
+                    proporcionar momentos emocionantes de fé.
+                  </p>
+                  <p>
+                    Acredito que a fé é uma fonte de força e paz, tanto nos
+                    momentos difíceis quanto nos momentos de alegria. E é esse
+                    sentimento que desejo compartilhar com você através de cada
+                    criação.
+                  </p>
+                </div>
+                <div class="pt-space-xs">
+                  <p
+                    class="font-verse-quote text-verse-quote text-secondary italic"
+                  >
+                    "Com amor e fé,<br />Stela — Criadora da ORANDO SENHOR"
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- ========================================== -->
+        <!-- 11. COMO FAZER SEU PEDIDO & SIMULADOR WPP   -->
+        <!-- ========================================== -->
+        <section class="py-space-xl" id="contato">
+          <div
+            class="max-w-7xl mx-auto px-gutter-mobile md:px-gutter lg:px-margin"
+          >
+            <!-- Section Header -->
+            <div
+              class="max-w-3xl mx-auto text-center space-y-space-xs mb-space-lg"
+            >
+              <span
+                class="font-label-sm text-label-sm tracking-widest text-primary uppercase font-semibold"
+                >Atendimento Direto &amp; Confiável</span
+              >
+              <h2 class="font-headline-lg text-headline-lg text-on-surface">
+                Seu próximo momento de fé começa aqui.
+              </h2>
+              <p class="font-body-md text-body-md text-on-surface-variant">
+                Comprar seu Pote de Bênção é simples, rápido e transparente.
+              </p>
+            </div>
+            <!-- 3 Steps of Ordering -->
+            <div
+              class="grid grid-cols-1 md:grid-cols-3 gap-space-md mb-space-lg"
+            >
+              <div
+                class="bg-surface-container p-space-md rounded-2xl space-y-space-xs shadow-sm"
+              >
+                <span
+                  class="font-label-sm text-label-sm font-bold text-on-primary bg-primary-container w-8 h-8 rounded-full inline-flex items-center justify-center"
+                  >01</span
+                >
+                <h3 class="font-headline-sm text-headline-sm text-on-surface">
+                  Escolha seu modelo
+                </h3>
+                <p class="font-body-sm text-body-sm text-on-surface-variant">
+                  Encontre o Pote de Bênção ou complemento que mais combina com
+                  você ou seu presenteado.
+                </p>
+              </div>
+              <div
+                class="bg-surface-container p-space-md rounded-2xl space-y-space-xs shadow-sm"
+              >
+                <span
+                  class="font-label-sm text-label-sm font-bold text-on-primary bg-primary-container w-8 h-8 rounded-full inline-flex items-center justify-center"
+                  >02</span
+                >
+                <h3 class="font-headline-sm text-headline-sm text-on-surface">
+                  Entre em contato
+                </h3>
+                <p class="font-body-sm text-body-sm text-on-surface-variant">
+                  Converse conosco pelo WhatsApp e informe os produtos desejados
+                  com um clique.
+                </p>
+              </div>
+              <div
+                class="bg-surface-container p-space-md rounded-2xl space-y-space-xs shadow-sm"
+              >
+                <span
+                  class="font-label-sm text-label-sm font-bold text-on-primary bg-primary-container w-8 h-8 rounded-full inline-flex items-center justify-center"
+                  >03</span
+                >
+                <h3 class="font-headline-sm text-headline-sm text-on-surface">
+                  Combine os detalhes
+                </h3>
+                <p class="font-body-sm text-body-sm text-on-surface-variant">
+                  Consulte disponibilidade, opções de mensagens (Salmos ou
+                  Padrão), formas de pagamento e prazos.
+                </p>
+              </div>
+            </div>
+            <!-- Interactive WhatsApp Message Simulator Component -->
+            <div
+              class="max-w-3xl mx-auto bg-surface-container-lowest rounded-3xl p-space-lg shadow-xl relative overflow-hidden"
+            >
+              <div class="flex items-center justify-between pb-space-md">
+                <div class="flex items-center gap-space-sm">
+                  <div
+                    class="w-10 h-10 rounded-full bg-secondary-container flex items-center justify-center"
+                  >
+                    <span
+                      class="material-symbols-outlined text-on-secondary-container"
+                      >mark_chat_unread</span
+                    >
+                  </div>
+                  <div>
+                    <h3
+                      class="font-headline-sm text-headline-sm text-on-surface"
+                    >
+                      Simulador de Pedido
+                    </h3>
+                    <p
+                      class="font-body-sm text-body-sm text-on-surface-variant"
+                    >
+                      Personalize a mensagem para envio imediato
+                    </p>
+                  </div>
+                </div>
+                <span
+                  class="font-label-sm text-label-sm text-primary uppercase font-semibold bg-surface-container px-space-sm py-1 rounded-full"
+                  >WhatsApp Online</span
+                >
+              </div>
+              <!-- Product Selector Dropdown -->
+              <div class="space-y-space-xs mb-space-md">
+                <label
+                  class="block font-label-md text-label-md text-on-surface-variant uppercase tracking-wider"
+                  for="productSelect"
+                >
+                  Selecione o modelo desejado:
+                </label>
+                <select
+                  class="w-full px-space-md py-space-sm bg-surface-container-low rounded-xl text-on-surface font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-primary"
+                  id="productSelect"
+                  onchange="updateSimulatorMessage()"
+                >
+                  <option value="Pote de Bênção - Clássico (R$ 56,00)">
+                    Pote de Bênção - Clássico (R$ 56,00)
+                  </option>
+                  <option value="Pote de Bênção - Luxo (R$ 65,00)">
+                    Pote de Bênção - Luxo (R$ 65,00)
+                  </option>
+                  <option value="Pote de Bênção - Potiche (R$ 43,00)">
+                    Pote de Bênção - Potiche (R$ 43,00)
+                  </option>
+                  <option value="Pote de Bênção - Mini Potiche (R$ 38,00)">
+                    Pote de Bênção - Mini Potiche (R$ 38,00)
+                  </option>
+                  <option value="Pote de Bênção - Petit (R$ 38,00)">
+                    Pote de Bênção - Petit (R$ 38,00)
+                  </option>
+                  <option value="Pote de Bênção - Mini Petit (R$ 33,00)">
+                    Pote de Bênção - Mini Petit (R$ 33,00)
+                  </option>
+                  <option value="Pote de Bênção - Retrô Petit (R$ 35,00)">
+                    Pote de Bênção - Retrô Petit (R$ 35,00)
+                  </option>
+                  <option value="Coleção de Natal - Bola de Natal (R$ 19,00)">
+                    Coleção de Natal - Bola de Natal (R$ 19,00)
+                  </option>
+                  <option value="Coleção de Natal - Estrela (R$ 25,00)">
+                    Coleção de Natal - Estrela (R$ 25,00)
+                  </option>
+                  <option
+                    value="Coleção de Natal - Mini Potiche Gold (R$ 40,00)"
+                  >
+                    Coleção de Natal - Mini Potiche Gold (R$ 40,00)
+                  </option>
+                  <option value="Coleção de Natal - Mimo Natalino (R$ 24,00)">
+                    Coleção de Natal - Mimo Natalino (R$ 24,00)
+                  </option>
+                  <option value="Complementos (Bandeja, Vaso ou Refil)">
+                    Complementos (Bandeja, Vaso ou Refil)
+                  </option>
+                </select>
+              </div>
+              <!-- Live Preview Textarea -->
+              <div class="space-y-space-xs mb-space-md">
+                <label
+                  class="block font-label-md text-label-md text-on-surface-variant uppercase tracking-wider"
+                >
+                  Mensagem que será enviada:
+                </label>
+                <div
+                  class="p-space-md bg-surface-container rounded-2xl font-body-md text-body-md text-on-surface leading-relaxed shadow-inner"
+                  id="messagePreview"
+                >
+                  Olá! Conheci a ORANDO SENHOR através do site e gostaria de
+                  saber mais sobre o modelo Pote de Bênção - Clássico (R$
+                  56,00). Poderia me informar a disponibilidade e as condições
+                  de pagamento e entrega?
+                </div>
+              </div>
+              <!-- Simulator Action Buttons -->
+              <div class="flex flex-col sm:flex-row items-center gap-space-sm">
+                <button
+                  class="w-full sm:w-1/2 py-space-sm px-space-md bg-surface-container-high hover:bg-surface-container-highest text-on-surface font-label-lg text-label-lg rounded-xl transition-all flex items-center justify-center gap-space-xs"
+                  id="copyBtn"
+                  onclick="copySimulatorMessage()"
+                >
+                  <span class="material-symbols-outlined text-[18px]"
+                    >content_copy</span
+                  >
+                  <span id="copyBtnText">Copiar mensagem</span>
+                </button>
+                <button
+                  class="w-full sm:w-1/2 py-space-sm px-space-md bg-primary-container hover:bg-primary text-on-primary font-label-lg text-label-lg rounded-xl shadow-md transition-all flex items-center justify-center gap-space-xs"
+                  onclick="
+                    const p = document.getElementById('messagePreview');
+                    const t = encodeURIComponent(
+                      p ? p.textContent.trim() : 'Olá!',
+                    );
+                    window.open(
+                      'https://api.whatsapp.com/send?phone=5513997204589&amp;text=' +
+                        t,
+                      '_blank',
+                    );
+                  "
+                >
+                  <span class="material-symbols-outlined text-[18px]"
+                    >send</span
+                  >
+                  <span>Abrir no WhatsApp</span>
+                </button>
+              </div>
+              <p
+                class="text-center font-verse-quote text-verse-quote text-secondary italic mt-space-md"
+              >
+                "Será um prazer preparar algo especial para você!"
+              </p>
+            </div>
+          </div>
+        </section>
+        <!-- ========================================== -->
+        <!-- 12. PERGUNTAS FREQUENTES (FAQ)             -->
+        <!-- ========================================== -->
+        <section class="py-space-xl bg-surface-container-low/50" id="faq">
+          <div
+            class="max-w-4xl mx-auto px-gutter-mobile md:px-gutter lg:px-margin"
+          >
+            <!-- Section Header -->
+            <div class="text-center space-y-space-xs mb-space-lg">
+              <span
+                class="font-label-sm text-label-sm tracking-widest text-primary uppercase font-semibold"
+                >Tire suas Dúvidas</span
+              >
+              <h2 class="font-headline-lg text-headline-lg text-on-surface">
+                Ficou com alguma dúvida?
+              </h2>
+              <p class="font-body-md text-body-md text-on-surface-variant">
+                Reunimos as respostas para as perguntas mais comuns sobre nossos
+                potes e pedidos.
+              </p>
+            </div>
+            <!-- Accordion Container -->
+            <div class="space-y-space-xs">
+              <!-- FAQ 1 -->
+              <details
+                class="group bg-surface-container-lowest rounded-2xl p-space-md shadow-sm transition-all open:shadow-md"
+              >
+                <summary
+                  class="flex items-center justify-between font-headline-sm text-headline-sm text-on-surface cursor-pointer list-none select-none"
+                >
+                  <span>O que vem dentro do Pote de Bênção?</span>
+                  <span
+                    class="material-symbols-outlined text-primary transition-transform duration-300 group-open:rotate-180"
+                    >expand_more</span
+                  >
+                </summary>
+                <div
+                  class="mt-space-sm pt-space-xs font-body-md text-body-md text-on-surface-variant space-y-2"
+                >
+                  <p>
+                    Dentro de cada pote você encontrará versículos bíblicos
+                    cuidadosamente selecionados, impressos em papel 90g de alta
+                    qualidade. Cada versículo é enrolado artesanalmente e preso
+                    com uma argolinha metálica dourada (ou prateada, para a
+                    edição dos Salmos).
+                  </p>
+                </div>
+              </details>
+              <!-- FAQ 2 -->
+              <details
+                class="group bg-surface-container-lowest rounded-2xl p-space-md shadow-sm transition-all open:shadow-md"
+              >
+                <summary
+                  class="flex items-center justify-between font-headline-sm text-headline-sm text-on-surface cursor-pointer list-none select-none"
+                >
+                  <span>Quantos versículos acompanham cada pote?</span>
+                  <span
+                    class="material-symbols-outlined text-primary transition-transform duration-300 group-open:rotate-180"
+                    >expand_more</span
+                  >
+                </summary>
+                <div
+                  class="mt-space-sm pt-space-xs font-body-md text-body-md text-on-surface-variant space-y-2"
+                >
+                  <p>
+                    A quantidade varia conforme o tamanho do frasco escolhido:
+                  </p>
+                  <ul class="list-disc list-inside space-y-1 text-secondary">
+                    <li>
+                      <strong>Clássico:</strong> aproximadamente 140 versículos.
+                    </li>
+                    <li>
+                      <strong>Luxo e Retrô Petit:</strong> aproximadamente 90
+                      versículos.
+                    </li>
+                    <li>
+                      <strong>Potiche:</strong> aproximadamente 70 versículos.
+                    </li>
+                    <li>
+                      <strong>Petit:</strong> aproximadamente 60 versículos.
+                    </li>
+                    <li>
+                      <strong>Mini Potiche e Mini Petit:</strong>
+                      aproximadamente 50 versículos.
+                    </li>
+                  </ul>
+                </div>
+              </details>
+              <!-- FAQ 3 -->
+              <details
+                class="group bg-surface-container-lowest rounded-2xl p-space-md shadow-sm transition-all open:shadow-md"
+              >
+                <summary
+                  class="flex items-center justify-between font-headline-sm text-headline-sm text-on-surface cursor-pointer list-none select-none"
+                >
+                  <span>Posso escolher mensagens apenas dos Salmos?</span>
+                  <span
+                    class="material-symbols-outlined text-primary transition-transform duration-300 group-open:rotate-180"
+                    >expand_more</span
+                  >
+                </summary>
+                <div
+                  class="mt-space-sm pt-space-xs font-body-md text-body-md text-on-surface-variant"
+                >
+                  <p>
+                    Sim! Temos a opção personalizada exclusiva "Mensagens dos
+                    Salmos", que contém versículos retirados somente do livro
+                    bíblico de Salmos e traz argolinhas prateadas delicadas.
+                    Basta sinalizar no seu pedido.
+                  </p>
+                </div>
+              </details>
+              <!-- FAQ 4 -->
+              <details
+                class="group bg-surface-container-lowest rounded-2xl p-space-md shadow-sm transition-all open:shadow-md"
+              >
+                <summary
+                  class="flex items-center justify-between font-headline-sm text-headline-sm text-on-surface cursor-pointer list-none select-none"
+                >
+                  <span>Existe uma versão com letras maiores?</span>
+                  <span
+                    class="material-symbols-outlined text-primary transition-transform duration-300 group-open:rotate-180"
+                    >expand_more</span
+                  >
+                </summary>
+                <div
+                  class="mt-space-sm pt-space-xs font-body-md text-body-md text-on-surface-variant"
+                >
+                  <p>
+                    Sim, oferecemos versões com tipografia ampliada para
+                    garantir uma leitura fácil, agradável e acessível a pessoas
+                    da melhor idade ou com restrições visuais.
+                  </p>
+                </div>
+              </details>
+              <!-- FAQ 5 -->
+              <details
+                class="group bg-surface-container-lowest rounded-2xl p-space-md shadow-sm transition-all open:shadow-md"
+              >
+                <summary
+                  class="flex items-center justify-between font-headline-sm text-headline-sm text-on-surface cursor-pointer list-none select-none"
+                >
+                  <span>Posso repor as mensagens do meu pote?</span>
+                  <span
+                    class="material-symbols-outlined text-primary transition-transform duration-300 group-open:rotate-180"
+                    >expand_more</span
+                  >
+                </summary>
+                <div
+                  class="mt-space-sm pt-space-xs font-body-md text-body-md text-on-surface-variant"
+                >
+                  <p>
+                    Com certeza. Oferecemos o kit
+                    <strong>Refil de Bênção</strong> com pacotes de 50 ou 100
+                    versículos novos para você renovar suas mensagens quantas
+                    vezes desejar.
+                  </p>
+                </div>
+              </details>
+              <!-- FAQ 6 -->
+              <details
+                class="group bg-surface-container-lowest rounded-2xl p-space-md shadow-sm transition-all open:shadow-md"
+              >
+                <summary
+                  class="flex items-center justify-between font-headline-sm text-headline-sm text-on-surface cursor-pointer list-none select-none"
+                >
+                  <span>Os produtos são artesanais?</span>
+                  <span
+                    class="material-symbols-outlined text-primary transition-transform duration-300 group-open:rotate-180"
+                    >expand_more</span
+                  >
+                </summary>
+                <div
+                  class="mt-space-sm pt-space-xs font-body-md text-body-md text-on-surface-variant"
+                >
+                  <p>
+                    Sim! Cada versículo é impresso, cortado, enrolado e montado
+                    um a um pelas mãos cuidadosas da nossa artesã Stela, com
+                    acabamento afetuoso, oração e atenção a cada detalhe.
+                  </p>
+                </div>
+              </details>
+              <!-- FAQ 7 -->
+              <details
+                class="group bg-surface-container-lowest rounded-2xl p-space-md shadow-sm transition-all open:shadow-md"
+              >
+                <summary
+                  class="flex items-center justify-between font-headline-sm text-headline-sm text-on-surface cursor-pointer list-none select-none"
+                >
+                  <span>Quais são as formas de pagamento?</span>
+                  <span
+                    class="material-symbols-outlined text-primary transition-transform duration-300 group-open:rotate-180"
+                    >expand_more</span
+                  >
+                </summary>
+                <div
+                  class="mt-space-sm pt-space-xs font-body-md text-body-md text-on-surface-variant"
+                >
+                  <p>
+                    Aceitamos pagamentos via PIX (com confirmação imediata),
+                    além de cartões de crédito e transferências bancárias
+                    combinadas diretamente pelo WhatsApp.
+                  </p>
+                </div>
+              </details>
+              <!-- FAQ 8 -->
+              <details
+                class="group bg-surface-container-lowest rounded-2xl p-space-md shadow-sm transition-all open:shadow-md"
+              >
+                <summary
+                  class="flex items-center justify-between font-headline-sm text-headline-sm text-on-surface cursor-pointer list-none select-none"
+                >
+                  <span>Vocês realizam entregas?</span>
+                  <span
+                    class="material-symbols-outlined text-primary transition-transform duration-300 group-open:rotate-180"
+                    >expand_more</span
+                  >
+                </summary>
+                <div
+                  class="mt-space-sm pt-space-xs font-body-md text-body-md text-on-surface-variant"
+                >
+                  <p>
+                    Sim, enviamos com carinho para todo o Brasil através dos
+                    Correios e transportadoras parceiras, com embalagem
+                    reforçada para garantir que seu vidro chegue intacto.
+                  </p>
+                </div>
+              </details>
+              <!-- FAQ 9 -->
+              <details
+                class="group bg-surface-container-lowest rounded-2xl p-space-md shadow-sm transition-all open:shadow-md"
+              >
+                <summary
+                  class="flex items-center justify-between font-headline-sm text-headline-sm text-on-surface cursor-pointer list-none select-none"
+                >
+                  <span>Qual é o prazo de produção?</span>
+                  <span
+                    class="material-symbols-outlined text-primary transition-transform duration-300 group-open:rotate-180"
+                    >expand_more</span
+                  >
+                </summary>
+                <div
+                  class="mt-space-sm pt-space-xs font-body-md text-body-md text-on-surface-variant"
+                >
+                  <p>
+                    Geralmente mantemos estoque para envio rápido. Em caso de
+                    personalizações especiais ou grandes quantidades para
+                    eventos/igrejas, o prazo médio de confecção artesanal é de 2
+                    a 5 dias úteis.
+                  </p>
+                </div>
+              </details>
+            </div>
+            <!-- Bottom Reassurance -->
+            <div class="mt-space-lg text-center space-y-space-sm">
+              <p class="font-body-md text-body-md text-on-surface-variant">
+                Ainda tem dúvidas? Estamos à inteira disposição para conversar
+                com você com carinho.
+              </p>
+              <a
+                class="inline-flex items-center gap-space-xs px-space-lg py-space-sm bg-primary-container text-on-primary font-label-lg text-label-lg rounded-xl shadow hover:bg-primary transition-all duration-300"
+                href="#contato"
+              >
+                <span class="material-symbols-outlined text-[18px]">chat</span>
+                <span>Converse conosco</span>
+              </a>
+            </div>
+          </div>
+        </section>
+        <!-- ========================================== -->
+        <!-- 13. CHAMADA FINAL                          -->
+        <!-- ========================================== -->
+        <section
+          class="py-space-xl bg-surface-container-high relative overflow-hidden text-center"
+        >
+          <!-- Decorative subtle circular backdrop -->
+          <div
+            class="absolute -top-24 -left-24 w-96 h-96 bg-primary-fixed-dim/20 rounded-full blur-3xl -z-10"
+          ></div>
+          <div
+            class="absolute -bottom-24 -right-24 w-96 h-96 bg-secondary-fixed/40 rounded-full blur-3xl -z-10"
+          ></div>
+          <div
+            class="max-w-4xl mx-auto px-gutter-mobile md:px-gutter lg:px-margin space-y-space-md"
+          >
+            <div
+              class="w-12 h-12 rounded-full bg-surface-container mx-auto flex items-center justify-center text-primary shadow-sm"
+            >
+              <span
+                class="material-symbols-outlined text-[28px]"
+                style="font-variation-settings: &quot;FILL&quot; 1"
+                >favorite</span
+              >
+            </div>
+            <h2
+              class="font-headline-lg text-headline-lg text-on-surface max-w-2xl mx-auto"
+            >
+              Que nunca faltem motivos para ter fé, agradecer e compartilhar
+              amor.
+            </h2>
+            <div
+              class="max-w-xl mx-auto space-y-1 font-verse-quote text-verse-quote text-secondary italic"
+            >
+              <p>Em cada mensagem, uma oportunidade de reflexão.</p>
+              <p>Em cada detalhe, um gesto de carinho.</p>
+              <p>
+                Em cada Pote de Bênção, um convite para estar mais perto de
+                Deus.
+              </p>
+            </div>
+            <p
+              class="font-body-lg text-body-lg text-on-surface-variant max-w-lg mx-auto"
+            >
+              Escolha seu modelo e leve a Palavra de Deus para os seus dias ou
+              para a vida de alguém especial.
+            </p>
+            <div class="pt-space-xs">
+              <a
+                class="inline-flex items-center gap-space-xs px-space-xl py-space-sm bg-primary-container text-on-primary font-label-lg text-label-lg rounded-xl shadow-lg hover:bg-primary transition-all duration-300"
+                href="#nossos-potes"
+              >
+                <span>Quero meu Pote de Bênção</span>
+                <span class="material-symbols-outlined text-[18px]">stars</span>
+              </a>
+            </div>
+            <div
+              class="pt-space-sm font-label-sm text-label-sm tracking-widest uppercase text-outline"
+            >
+              Receba diariamente amor, fé e gratidão!
+            </div>
+          </div>
+        </section>
+        <!-- ========================================== -->
+        <!-- 14. SEO & META INFORMATION BADGE           -->
+        <!-- ========================================== -->
+        <section class="py-space-md bg-surface-container-highest/40">
+          <div
+            class="max-w-7xl mx-auto px-gutter-mobile md:px-gutter lg:px-margin text-center"
+          >
+            <div
+              class="flex flex-wrap items-center justify-center gap-space-xs text-outline font-label-sm text-label-sm"
+            >
+              <span class="font-semibold text-on-surface-variant"
+                >Keywords Devocionais:</span
+              >
+              <span class="px-2 py-0.5 bg-surface-container rounded-md"
+                >Potes de Bênção</span
+              >
+              <span class="px-2 py-0.5 bg-surface-container rounded-md"
+                >Presentes Cristãos Artesanais</span
+              >
+              <span class="px-2 py-0.5 bg-surface-container rounded-md"
+                >Versículos Bíblicos em Rolo</span
+              >
+              <span class="px-2 py-0.5 bg-surface-container rounded-md"
+                >Coleção de Natal Cristã</span
+              >
+              <span class="px-2 py-0.5 bg-surface-container rounded-md"
+                >Orando Senhor</span
+              >
+            </div>
+          </div>
+        </section>
+      </div>
+      <!-- Vanilla Interactive Scripts for Micro-Interactions -->
+      <script>
+        function selectProduct(productName) {
+          const selectElem = document.getElementById("productSelect");
+          if (selectElem) {
+            let found = false;
+            for (let i = 0; i < selectElem.options.length; i++) {
+              if (
+                selectElem.options[i].value.includes(productName) ||
+                productName.includes(
+                  selectElem.options[i].text.split("(")[0].trim(),
+                )
+              ) {
+                selectElem.selectedIndex = i;
+                found = true;
+                break;
+              }
+            }
+            if (!found) {
+              selectElem.value = productName;
+            }
+            updateSimulatorMessage();
+          }
+          const contatoSection = document.getElementById("contato");
+          if (contatoSection) {
+            contatoSection.scrollIntoView({ behavior: "smooth" });
+          }
+        }
+
+        function updateSimulatorMessage() {
+          const selectElem = document.getElementById("productSelect");
+          const previewElem = document.getElementById("messagePreview");
+          if (!selectElem || !previewElem) return;
+
+          const chosen = selectElem.value;
+          const msg = `Olá! Conheci a ORANDO SENHOR através do site e gostaria de saber mais sobre o modelo ${chosen}. Poderia me informar a disponibilidade e as condições de pagamento e entrega?`;
+          previewElem.textContent = msg;
+        }
+
+        function copySimulatorMessage() {
+          const previewElem = document.getElementById("messagePreview");
+          const copyBtnText = document.getElementById("copyBtnText");
+          if (!previewElem) return;
+
+          navigator.clipboard
+            .writeText(previewElem.textContent.trim())
+            .then(() => {
+              if (copyBtnText) {
+                copyBtnText.textContent = "Mensagem copiada!";
+                setTimeout(() => {
+                  copyBtnText.textContent = "Copiar mensagem";
+                }, 2500);
+              }
+            })
+            .catch((err) => {
+              console.error("Falha ao copiar:", err);
+            });
+        }
+
+        function openWhatsAppSimulator() {
+          const previewElem = document.getElementById("messagePreview");
+          const text = encodeURIComponent(
+            previewElem
+              ? previewElem.textContent.trim()
+              : "Olá, gostaria de fazer um pedido na ORANDO SENHOR!",
+          );
+          // WhatsApp direct deep link
+          window.open(
+            `https://api.whatsapp.com/send?phone=5513997204589&text=${text}`,
+            "_blank",
+          );
+        }
+      </script>
+    </main>
+    <footer class="w-full bg-surface-container-low text-on-surface">
+      <div
+        class="max-w-7xl mx-auto px-gutter-mobile md:px-gutter lg:px-margin pt-space-xl pb-space-lg"
+      >
+        <div
+          class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-space-lg pb-space-lg"
+        >
+          <div class="lg:col-span-5 space-y-space-md">
+            <div class="flex items-center gap-space-sm">
+              <img
+                alt="ORANDO SENHOR Logo"
+                class="h-8 w-auto object-contain"
+                src="https://lh3.googleusercontent.com/aida/ALJJyrDGddcw7RfQU-xju3lmzVJlnRSJZ7ypYb3ScF0jrtsygxUwREWZQRG_oS8egclBhrXLt1pWfqHRiZ743EEPAa0xuPPPa26kyitdHC-Aoxx9KWK5tF5OKzmonRUwLdYVy4yaxlx_DWo3--8qdtkCBP-flBta2bhT7X-8u3hOgzMnjqiBOzWxI_VNMAXoqkDqlZpCx2hKfckbOM2sPchSBdGJJFL9zeK1EKpstYzUikF_"
+              /><span
+                class="font-headline-sm text-headline-sm uppercase tracking-wide text-on-surface"
+                >ORANDO SENHOR</span
+              >
+            </div>
+            <p
+              class="font-verse-quote text-verse-quote text-secondary max-w-md italic"
+            >
+              "Receba diariamente amor, fé e gratidão!"
+            </p>
+            <p
+              class="font-body-sm text-body-sm text-on-surface-variant max-w-sm"
+            >
+              Potes de bênçãos artesanais, mensagens de devoção e presentes
+              espirituais feitos à mão com cuidado e propósito para tocar
+              corações.
+            </p>
+          </div>
+          <div class="lg:col-span-3 space-y-space-sm">
+            <h3
+              class="font-label-md text-label-md uppercase tracking-wider text-primary font-semibold"
+            >
+              Navegação
+            </h3>
+            <ul
+              class="space-y-space-xs font-body-md text-body-md text-on-surface-variant"
+            >
+              <li class="py-0.5">
+                <a
+                  class="hover:text-primary transition-colors"
+                  data-path="inicio"
+                  href="#hero"
+                  >Início</a
+                >
+              </li>
+              <li class="py-0.5">
+                <a
+                  class="hover:text-primary transition-colors"
+                  data-path="nossos-potes"
+                  href="#nossos-potes"
+                  >Nossos Potes de Bênção</a
+                >
+              </li>
+              <li class="py-0.5">
+                <a
+                  class="hover:text-primary transition-colors"
+                  data-path="colecao-de-natal"
+                  href="#natal"
+                  >Coleção de Natal</a
+                >
+              </li>
+              <li class="py-0.5">
+                <a
+                  class="hover:text-primary transition-colors"
+                  data-path="complementos"
+                  href="#complementos"
+                  >Complementos &amp; Mimos</a
+                >
+              </li>
+              <li class="py-0.5">
+                <a
+                  class="hover:text-primary transition-colors"
+                  data-path="sobre-nos"
+                  href="#sobre-nos"
+                  >Nossa História</a
+                >
+              </li>
+              <li class="py-0.5">
+                <a
+                  class="hover:text-primary transition-colors"
+                  data-path="perguntas-frequentes"
+                  href="#faq"
+                  >Perguntas Frequentes</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="lg:col-span-4 space-y-space-sm">
+            <h3
+              class="font-label-md text-label-md uppercase tracking-wider text-primary font-semibold"
+            >
+              Contato &amp; Devoção
+            </h3>
+            <div
+              class="space-y-space-sm font-body-sm text-body-sm text-on-surface-variant"
+            >
+              <p>
+                Atendimento humanizado para encomendas especiais e pedidos
+                personalizados:
+              </p>
+              <div class="flex flex-col gap-space-xs pt-space-xs">
+                <a
+                  class="inline-flex items-center gap-space-xs text-primary hover:text-on-surface transition-colors font-label-lg text-label-lg"
+                  href="#contato"
+                  ><span class="material-symbols-outlined text-[18px]"
+                    >chat</span
+                  ><span>Fale conosco via WhatsApp</span></a
+                ><a
+                  class="inline-flex items-center gap-space-xs text-on-surface-variant hover:text-primary transition-colors font-label-lg text-label-lg"
+                  href="https://instagram.com/orandosenhor"
+                  rel="noopener noreferrer"
+                  target="_blank"
+                  ><span class="material-symbols-outlined text-[18px]"
+                    >favorite</span
+                  ><span>Instagram @orandosenhor</span></a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+        <div
+          class="pt-space-lg flex flex-col md:flex-row items-center justify-between gap-space-sm text-center md:text-left"
+        >
+          <p class="font-body-sm text-body-sm text-on-surface-variant">
+            ORANDO SENHOR — Receba diariamente amor, fé e gratidão! Todos os
+            direitos reservados.
+          </p>
+          <div
+            class="flex items-center gap-space-md font-label-sm text-label-sm text-on-surface-variant"
+          >
+            <a class="hover:text-primary transition-colors" href="#sobre-nos"
+              >Termos de Uso</a
+            ><span class="opacity-40">•</span
+            ><a class="hover:text-primary transition-colors" href="#sobre-nos"
+              >Privacidade</a
+            ><span class="opacity-40">•</span
+            ><a class="hover:text-primary transition-colors" href="#contato"
+              >Envios e Prazos</a
+            >
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <div
+      id="whatsapp-floating-widget"
+      class="fixed bottom-6 right-6 z-50 flex flex-col items-end gap-3 max-w-[320px] sm:max-w-sm"
+    >
+      <div
+        id="whatsapp-chat-balloon"
+        style="
+          transform: translateY(0px);
+          pointer-events: auto;
+          transition:
+            opacity 700ms ease-out,
+            transform 700ms ease-out;
+          opacity: 1;
+        "
+        class="bg-surface-container-lowest rounded-2xl p-space-sm shadow-xl border border-outline-variant/30 transform origin-bottom-right relative"
+        data-stitch-orig-opacity="0"
+      >
+        <button
+          type="button"
+          onclick="
+            event.stopPropagation();
+            this.closest('#whatsapp-chat-balloon').style.display = 'none';
+          "
+          class="absolute top-2 right-2 text-outline hover:text-on-surface p-1 rounded-full transition-colors leading-none"
+          aria-label="Fechar mensagem"
+        >
+          <span class="material-symbols-outlined text-[16px]">close</span>
+        </button>
+        <div class="flex items-center gap-2 mb-2">
+          <div class="relative shrink-0">
+            <img
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuCRbwOE4BOzIHuIE6n9z5v9MPKjoPvsU2-5A4OJC5HDmb9SXmCqXuMtHcgCd-G3GpDaYVGKnDep11rHGY5w9VsbAPG1Ae2QdkQGhoqAMPktnBrdJIWeLCfOE7m24oEOtC_Ckdqi3IgggR9T6F1SDhDv3xifVx97LzvqhwHT7LsLevrb_kKtdDx_IXPQQGcVlwR5WhnuOPz-UopS0aeBZjawZBoimU0pKaE-cMpLUGM"
+              alt="Stela"
+              class="w-9 h-9 rounded-full object-cover shadow-sm"
+            /><span
+              class="absolute bottom-0 right-0 w-2.5 h-2.5 bg-[#25D366] border-2 border-white rounded-full"
+            ></span>
+          </div>
+          <div>
+            <h4
+              class="font-label-md text-label-md font-semibold text-on-surface leading-tight"
+            >
+              Stela • Ateliê
+            </h4>
+            <span class="text-[11px] text-[#25D366] font-medium leading-none"
+              >Online agora</span
+            >
+          </div>
+        </div>
+        <p
+          class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed mb-3"
+        >
+          Olá! Paz do Senhor ✨ Posso te ajudar a escolher o seu Pote de Bênção
+          ou lembrancinha especial?
+        </p>
+        <a
+          href="https://api.whatsapp.com/send?phone=5513997204589&amp;text=Ol%C3%A1!%20Gostaria%20de%20conhecer%20mais%20sobre%20os%20Potes%20de%20B%C3%AAn%C3%A7%C3%A3o%20e%20tirar%20algumas%20d%C3%BAvidas.%20Pode%20me%20ajudar%3F"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="block text-center py-1.5 px-space-sm bg-primary-container hover:bg-primary text-on-primary font-label-sm text-label-sm rounded-lg transition-colors shadow-sm"
+          >Iniciar conversa</a
+        >
+      </div>
+      <a
+        href="https://api.whatsapp.com/send?phone=5513997204589&amp;text=Ol%C3%A1!%20Gostaria%20de%20conhecer%20mais%20sobre%20os%20Potes%20de%20B%C3%AAn%C3%A7%C3%A3o%20e%20tirar%20algumas%20d%C3%BAvidas.%20Pode%20me%20ajudar%3F"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Fale conosco pelo WhatsApp"
+        class="bg-[#25D366] text-white hover:bg-[#20bd5a] shadow-xl hover:shadow-2xl transition-all duration-300 rounded-full px-5 py-3.5 flex items-center gap-3 group"
+        ><span class="relative flex h-3 w-3"
+          ><span
+            class="animate-ping absolute inline-flex h-full w-full rounded-full bg-white opacity-75"
+          ></span
+          ><span
+            class="relative inline-flex rounded-full h-3 w-3 bg-white"
+          ></span></span
+        ><svg
+          class="w-6 h-6 fill-current shrink-0 transform group-hover:scale-110 transition-transform duration-300"
+          viewBox="0 0 24 24"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"
+          ></path>
+        </svg>
+        <div class="flex flex-col text-left leading-tight">
+          <span
+            class="text-[11px] font-medium tracking-wide uppercase opacity-90"
+            >Online agora</span
+          ><span class="text-[14px] font-bold">Fale conosco pelo WhatsApp</span>
+        </div></a
+      >
+      <div id="whatsapp-timer-handler" style="display: none">
+        <img
+          src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+          onload="setTimeout(function(){ var b = document.getElementById('whatsapp-chat-balloon'); if(b &amp, b.style.display !== 'none'){ b.style.opacity = '1'; b.style.transform = 'translateY(0)'; b.style.pointerEvents = 'auto'; } }, 4000);"
+          alt=""
+        />
+      </div>
+    </div>
+  </body>
+</html>
