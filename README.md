@@ -1,211 +1,84 @@
-ORANDO SENHOR — Potes de Bênção & Presentes Cristãos
+# ORANDO SENHOR
 
-Landing page artesanal, devocional e acolhedora desenvolvida para a marca ORANDO SENHOR, especializada em potes de bênção com versículos bíblicos enrolados à mão, peças de decoração cristã e presentes com propósito.
+Landing page estática da marca ORANDO SENHOR, com versões desktop/responsiva e
+mobile dedicadas.
 
+## Estrutura do projeto
 
+```text
+OrandoSenhor/
+├── index.html             # Estrutura da versão desktop/responsiva
+├── style.css              # Estilos personalizados da versão desktop
+├── index-tailwind.js      # Configuração do Tailwind da versão desktop
+├── index.js               # Interações da versão desktop
+├── mobile.html            # Estrutura da versão mobile
+├── mobile.css             # Estilos personalizados da versão mobile
+├── mobile-tailwind.js     # Configuração do Tailwind da versão mobile
+├── mobile.js              # Interações da versão mobile
+└── README.md
+```
 
-📁 Estrutura do Projeto para VS Code
+Os arquivos HTML contêm apenas a estrutura e os elementos da página. Os estilos
+personalizados ficam nos arquivos CSS, enquanto as configurações do Tailwind e
+as interações ficam nos arquivos JavaScript correspondentes.
 
-Organize os arquivos da seguinte maneira dentro de uma pasta no seu computador:
+## Como executar
 
-orando-senhor/
-├── index.html          # Versão principal / Desktop e responsiva
-├── mobile.html         # Versão dedicada para dispositivos móveis
-├── README.md           # Guia de instalação, edição e publicação
-└── assets/
-    └── images/         # (Opcional) Fotos locais caso deseje substituir as imagens em nuvem
+1. Abra a pasta do projeto no VS Code.
+2. Instale a extensão Live Server.
+3. Clique com o botão direito em `index.html` ou `mobile.html`.
+4. Selecione **Open with Live Server**.
 
+Também é possível abrir os arquivos HTML diretamente no navegador, mas o Live
+Server facilita o desenvolvimento e a atualização automática.
 
+## Tecnologias
 
-🚀 Como Executar Localmente no VS Code
+- HTML5
+- CSS personalizado
+- Tailwind CSS via CDN
+- Google Fonts e Material Symbols
+- JavaScript puro
 
+## Interações existentes
 
+- Simulador de mensagem para o WhatsApp
+- Copiar mensagem para a área de transferência
+- Seleção de modelos e rolagem para o simulador
+- FAQ em acordeão na versão mobile
+- Botões flutuantes e balão de atendimento do WhatsApp
+- Navegação por links de âncoras
 
+## Personalização
 
+### Número do WhatsApp
 
-Baixar ou Copiar os Códigos:
+Procure pelo número `5513997204589` nos arquivos HTML e JavaScript e substitua
+por outro número contendo apenas código do país, DDD e telefone.
 
+### Textos, modelos e preços
 
+Os textos, modelos e preços ficam diretamente no arquivo HTML correspondente.
+Edite o conteúdo da página e mantenha as classes existentes para preservar o
+layout.
 
+### Cores e estilos
 
+- Estilos da versão desktop: `style.css`
+- Estilos da versão mobile: `mobile.css`
+- Configurações de cores e tamanhos do Tailwind:
+  `index-tailwind.js` e `mobile-tailwind.js`
 
-Salve o código da versão principal como index.html.
+### Imagens
 
+As imagens atuais são carregadas por URLs externas. Para usar imagens locais,
+crie uma pasta `assets/images`, coloque os arquivos nela e altere o atributo
+`src` das tags `<img>` no HTML correspondente.
 
+## Publicação
 
-Salve o código da versão mobile como mobile.html.
+O projeto é totalmente estático. Pode ser publicado no GitHub Pages, Netlify,
+Vercel ou em qualquer hospedagem de arquivos estáticos.
 
-
-
-Salve este documento como README.md.
-
-
-
-Abrir no Visual Studio Code:
-
-
-
-
-
-Abra o VS Code.
-
-
-
-Vá no menu superior: File (Arquivo) > Open Folder... (Abrir Pasta) e selecione a pasta orando-senhor.
-
-
-
-Visualizar no Navegador (Live Server):
-
-
-
-
-
-Instale a extensão Live Server (do autor Ritwick Dey) na aba de Extensões do VS Code (Ctrl+Shift+X ou Cmd+Shift+X).
-
-
-
-Clique com o botão direito sobre o arquivo index.html (ou mobile.html) e escolha "Open with Live Server".
-
-
-
-A página abrirá automaticamente no seu navegador padrão e será atualizada em tempo real sempre que você salvar alterações (Ctrl+S / Cmd+S).
-
-
-
-🛠️ Tecnologias Utilizadas
-
-
-
-
-
-HTML5 Semântico: Estrutura acessível com metatags de SEO e Open Graph para compartilhamento em redes sociais.
-
-
-
-Tailwind CSS (via CDN): Estilização rápida e flexível através de classes utilitárias modernas.
-
-
-
-Google Fonts:
-
-
-
-
-
-Playfair Display: Tipografia serifada clássica para títulos elegantes e devocionais.
-
-
-
-Plus Jakarta Sans: Tipografia moderna e legível para parágrafos e botões.
-
-
-
-Google Material Symbols & Icons: Ícones minimalistas para complementos, navegação e tópicos explicativos.
-
-
-
-Vanilla JavaScript:
-
-
-
-
-
-Rolagem suave (Smooth Scroll) para links de âncoras.
-
-
-
-Temporizador de 4 segundos para o balão flutuante de acolhimento do WhatsApp.
-
-
-
-Botão de fechar (dismiss) para o balão.
-
-
-
-Simulador interativo de mensagens de pedido com cópia rápida para o WhatsApp.
-
-
-
-⚙️ Personalizações Rápidas
-
-1. Alterar Número de Telefone ou Mensagens do WhatsApp
-
-Todos os botões de ação e o widget flutuante utilizam o link da API do WhatsApp.
-Para trocar o número ou customizar o texto pré-definido:
-
-
-
-
-
-Pressione Ctrl + F (ou Cmd + F no Mac) no VS Code.
-
-
-
-Procure por: 5513997204589.
-
-
-
-Substitua pelo seu código de país + DDD + número de telefone (apenas dígitos).
-
-
-
-Para o texto, ajuste o parâmetro ?text=... (usando URL encode se necessário).
-
-2. Substituir Fotos por Imagens Locais
-
-Atualmente, as imagens utilizam URLs otimizadas geradas na plataforma. Caso prefira usar suas próprias fotos tiradas com câmera:
-
-
-
-
-
-Coloque seus arquivos na pasta assets/images/ (ex: assets/images/pote-classico.jpg).
-
-
-
-No HTML correspondente, localize a tag <img> do produto e altere o atributo src:
-
- <!-- De: -->
- <img src="https://..." alt="Pote Clássico" />
- <!-- Para: -->
- <img src="./assets/images/pote-classico.jpg" alt="Pote Clássico" />
-
-3. Ajustar Preços e Modelos
-
-Os cards de produtos possuem estrutura idêntica e clara:
-
-<div class="product-card ...">
-  ...
-  <h3 class="font-serif ...">Nome do Modelo</h3>
-  <span class="price font-bold ...">R$ 56,00</span>
-  ...
-</div>
-
-Altere os valores de texto livremente direto no HTML.
-
-
-
-🌐 Publicação na Web Gratuita (Hosting)
-
-Esta landing page é 100% estática (não necessita de banco de dados nem servidor backend), o que permite hospedá-la gratuitamente em minutos em serviços como:
-
-
-
-
-
-Vercel (vercel.com) — Basta arrastar a pasta ou conectar seu repositório GitHub.
-
-
-
-Netlify (netlify.com) — Permite "Drag and Drop" da pasta do projeto direto no painel web.
-
-
-
-GitHub Pages — Gratuito direto do seu repositório no GitHub.
-
-
-
-📄 Direitos e Marca
-
-© ORANDO SENHOR — Receba diariamente amor, fé e gratidão! Todos os direitos reservados.
+Ao publicar, mantenha todos os arquivos na mesma pasta, pois os links entre
+HTML, CSS e JavaScript são relativos.

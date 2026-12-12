@@ -20,8 +20,7 @@
     href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
     rel="stylesheet" />
   <script src="https://cdn.tailwindcss.com"></script>
-  <script
-    id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-tertiary": "#ffffff", "on-error-container": "#93000a", "error": "#ba1a1a", "surface-bright": "#fff8f3", "on-secondary-fixed-variant": "#544339", "on-tertiary-container": "#302927", "outline": "#807568", "error-container": "#ffdad6", "secondary-container": "#f4dbcc", "primary-fixed": "#ffddaf", "surface-container-highest": "#ebe1d6", "on-primary-container": "#3c2600", "surface-container-lowest": "#ffffff", "on-primary-fixed": "#281800", "inverse-primary": "#ecbf7c", "surface-container-low": "#fcf2e7", "surface-tint": "#7a581f", "on-surface-variant": "#4f4539", "on-secondary-container": "#725f53", "on-tertiary-fixed-variant": "#4d4543", "on-surface": "#1f1b14", "primary": "#7a581f", "on-error": "#ffffff", "outline-variant": "#d2c4b4", "surface-container-high": "#f1e7dc", "inverse-on-surface": "#f9efe4", "secondary-fixed-dim": "#dac2b4", "secondary-fixed": "#f7decf", "background": "#fff8f3", "inverse-surface": "#353028", "secondary": "#6d5b4f", "surface-variant": "#ebe1d6", "on-background": "#1f1b14", "surface-dim": "#e2d9ce", "primary-fixed-dim": "#ecbf7c", "on-primary-fixed-variant": "#5f4108", "surface-container": "#f6ece1", "primary-container": "#b38b4d", "tertiary": "#665c5a", "tertiary-container": "#9a8f8c", "on-tertiary-fixed": "#211a18", "on-primary": "#ffffff", "tertiary-fixed-dim": "#d0c4c0", "on-secondary-fixed": "#261910", "tertiary-fixed": "#ede0dc", "surface": "#fff8f3", "on-secondary": "#ffffff" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-xl": "3rem", "margin": "3rem", "gutter-mobile": "1rem", "space-lg": "1.75rem", "gutter": "1.5rem", "space-md": "1rem", "space-xs": "0.25rem", "margin-mobile": "1.25rem", "space-sm": "0.5rem" }, "fontFamily": { "headline-md": ["Playfair Display"], "headline-lg": ["Playfair Display"], "body-md": ["Plus Jakarta Sans"], "headline-sm": ["Playfair Display"], "display-lg": ["Playfair Display"], "label-lg": ["Plus Jakarta Sans"], "verse-quote": ["Playfair Display"], "label-sm": ["Plus Jakarta Sans"], "display-lg-mobile": ["Playfair Display"], "headline-lg-mobile": ["Playfair Display"], "body-sm": ["Plus Jakarta Sans"], "body-lg": ["Plus Jakarta Sans"], "label-md": ["Plus Jakarta Sans"] }, "fontSize": { "headline-md": ["28px", { "lineHeight": "36px", "fontWeight": "500" }], "headline-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.01em", "fontWeight": "400" }], "body-md": ["15px", { "lineHeight": "24px", "fontWeight": "400" }], "headline-sm": ["22px", { "lineHeight": "30px", "fontWeight": "500" }], "display-lg": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "400" }], "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.04em", "fontWeight": "600" }], "verse-quote": ["20px", { "lineHeight": "32px", "letterSpacing": "0.02em", "fontWeight": "400" }], "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.08em", "fontWeight": "600" }], "display-lg-mobile": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.01em", "fontWeight": "400" }], "headline-lg-mobile": ["28px", { "lineHeight": "36px", "fontWeight": "400" }], "body-sm": ["13px", { "lineHeight": "20px", "fontWeight": "400" }], "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.06em", "fontWeight": "500" }] } } } }</script>
+  <script src="mobile-tailwind.js"></script>
 </head>
 
 <body
@@ -57,7 +56,8 @@
         <div class="flex flex-col gap-3">
           <div
             class="inline-flex self-start items-center gap-1.5 bg-surface-container px-3 py-1.5 rounded-full text-primary">
-            <span class="material-symbols-outlined text-[15px]" style="font-variation-settings: 'FILL' 1;">spa</span>
+            <span
+              class="material-symbols-outlined material-symbols-filled text-[15px]">spa</span>
             <span class="font-label-sm text-label-sm uppercase tracking-wider">FEITO À MÃO • INSPIRADO PELA FÉ • CRIADO
               COM AMOR</span>
           </div>
@@ -80,8 +80,8 @@
           <div
             class="absolute bottom-3 left-3 right-3 bg-surface-bright/95 backdrop-blur-md rounded-xl p-3 shadow-md flex items-center justify-between">
             <div class="flex items-center gap-2">
-              <span class="material-symbols-outlined text-primary text-[20px]"
-                style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+              <span
+                class="material-symbols-outlined material-symbols-filled text-primary text-[20px]">auto_awesome</span>
               <span class="font-label-sm text-label-sm font-semibold text-on-surface">Potes de Bênção a partir de</span>
             </div>
             <span class="font-headline-sm text-headline-sm text-primary font-bold">R$ 33,00</span>
@@ -113,8 +113,8 @@
         <div class="flex flex-col gap-3.5">
           <div class="bg-surface-bright p-5 rounded-2xl shadow-sm flex flex-col gap-2">
             <div class="flex items-center gap-2.5 text-primary">
-              <span class="material-symbols-outlined text-[22px]"
-                style="font-variation-settings: 'FILL' 1;">favorite</span>
+              <span
+                class="material-symbols-outlined material-symbols-filled text-[22px]">favorite</span>
               <h3 class="font-headline-sm text-[18px] text-on-surface">Fé e Conforto</h3>
             </div>
             <p class="font-body-md text-body-md text-on-surface-variant">
@@ -507,8 +507,8 @@
         </div>
         <!-- Quality Guarantee Seal Banner -->
         <div class="bg-secondary-container/40 p-4 rounded-2xl flex items-start gap-3">
-          <span class="material-symbols-outlined text-primary text-[26px] shrink-0 mt-0.5"
-            style="font-variation-settings: 'FILL' 1;">verified</span>
+          <span
+            class="material-symbols-outlined material-symbols-filled text-primary text-[26px] shrink-0 mt-0.5">verified</span>
           <div class="flex flex-col gap-1">
             <span class="font-label-md text-label-md text-on-surface font-semibold">Padrão de Qualidade Orando
               Senhor</span>
@@ -1137,62 +1137,7 @@
         </a>
       </section>
     </div>
-    <script>
-        (function () {
-          // Simulator Interactive Logic
-          const selectElem = document.getElementById('pote-select');
-          const previewElem = document.getElementById('message-preview');
-          const btnSend = document.getElementById('btn-whatsapp-send');
-          const btnCopy = document.getElementById('btn-copy-msg');
-          const copyText = document.getElementById('copy-btn-text');
-
-          if (selectElem && previewElem && btnSend) {
-            function updateSimulator() {
-              const val = selectElem.value;
-              const msg = `Olá Stela! Gostaria de fazer o pedido do ${val}. Poderia me informar o valor do frete e o prazo de envio?`;
-              previewElem.textContent = `"${msg}"`;
-              btnSend.href = `https://wa.me/5513997204589?text=${encodeURIComponent(msg)}`;
-            }
-
-            selectElem.addEventListener('change', updateSimulator);
-
-            if (btnCopy) {
-              btnCopy.addEventListener('click', function () {
-                const val = selectElem.value;
-                const msg = `Olá Stela! Gostaria de fazer o pedido do ${val}. Poderia me informar o valor do frete e o prazo de envio?`;
-                navigator.clipboard.writeText(msg).then(() => {
-                  copyText.textContent = 'Mensagem copiada!';
-                  setTimeout(() => {
-                    copyText.textContent = 'Copiar Mensagem';
-                  }, 2500);
-                }).catch(() => {
-                  copyText.textContent = 'Falha ao copiar';
-                });
-              });
-            }
-          }
-
-          // Accordion Logic for FAQ
-          const faqToggles = document.querySelectorAll('.faq-toggle');
-          faqToggles.forEach(toggle => {
-            toggle.addEventListener('click', function () {
-              const item = this.closest('.faq-item');
-              const content = item.querySelector('.faq-content');
-              const icon = this.querySelector('.material-symbols-outlined');
-              const isHidden = content.classList.contains('hidden');
-
-              // Close all others
-              document.querySelectorAll('.faq-content').forEach(c => c.classList.add('hidden'));
-              document.querySelectorAll('.faq-toggle .material-symbols-outlined').forEach(i => i.style.transform = 'rotate(0deg)');
-
-              if (isHidden) {
-                content.classList.remove('hidden');
-                icon.style.transform = 'rotate(180deg)';
-              }
-            });
-          });
-        })();
-    </script>
+    <script src="mobile.js"></script>
     <footer
       class="mt-space-xl px-gutter-mobile py-space-lg bg-surface-container-low rounded-t-xl mx-2 shadow-[0_-1px_12px_rgba(0,0,0,0.02)]">
       <div class="flex flex-col items-center text-center gap-space-md">
@@ -1225,8 +1170,7 @@
   <div class="fixed bottom-20 right-3 z-50 flex flex-col items-end gap-2.5 max-w-[280px]">
     <div
       class="bg-surface-bright/95 backdrop-blur-md text-on-surface p-3.5 rounded-2xl shadow-lg border border-outline-variant/50 relative flex flex-col gap-2 opacity-0 translate-y-3 pointer-events-none transition-all duration-700 ease-out cursor-pointer"
-      id="whatsapp-bubble"
-      onclick="window.open('https://wa.me/5513997204589?text=Ol%C3%A1!%20Gostaria%20de%20conhecer%20mais%20sobre%20os%20Potes%20de%20B%C3%AAn%C3%A7%C3%A3o%20e%20tirar%20algumas%20d%C3%BAvidas.', '_blank')">
+      id="whatsapp-bubble">
       <div class="flex items-center justify-between gap-2">
         <div class="flex items-center gap-2">
           <div class="relative"><img alt="Stela - Atendimento"
@@ -1238,8 +1182,8 @@
               class="font-label-sm text-[10px] text-primary flex items-center gap-1 mt-0.5"><span
                 class="w-1.5 h-1.5 rounded-full bg-[#25D366]"></span>Online agora</span>
           </div>
-        </div><button aria-label="Fechar mensagem" class="text-on-surface-variant hover:text-on-surface p-1"
-          onclick="event.stopPropagation(); document.getElementById('whatsapp-bubble').style.display='none';"
+        </div>        <button aria-label="Fechar mensagem" id="closeWhatsAppBubble"
+          class="text-on-surface-variant hover:text-on-surface p-1"
           type="button"><span class="material-symbols-outlined text-[16px]">close</span></button>
       </div>
       <p

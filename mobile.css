@@ -49,3 +49,11 @@
 #whatsapp-bubble:not([data-closed="true"]) {
   animation: balloonFadeIn 4.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
 }
+
+.material-symbols-filled {
+  font-variation-settings: "FILL" 1;
+}
+
+.faq-toggle-icon--open {
+  transform: rotate(180deg);
+}

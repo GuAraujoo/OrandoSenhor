@@ -22,3 +22,16 @@
 ::-webkit-scrollbar {
   display: none;
 }
+
+.material-symbols-filled {
+  font-variation-settings: "FILL" 1;
+}
+
+#whatsapp-chat-balloon {
+  transform: translateY(0);
+  pointer-events: auto;
+  transition:
+    opacity 700ms ease-out,
+    transform 700ms ease-out;
+  opacity: 1;
+}

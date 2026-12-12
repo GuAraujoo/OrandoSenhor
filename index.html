@@ -18,169 +18,7 @@
     rel="stylesheet" />
   <link href="style.css" rel="stylesheet" />
   <script src="https://cdn.tailwindcss.com"></script>
-  <script id="tailwind-config">
-    tailwind.config = {
-      darkMode: "class",
-      theme: {
-        extend: {
-          colors: {
-            "on-primary-container": "#3c2600",
-            "surface-container-high": "#f1e7dc",
-            "surface-container-low": "#fcf2e7",
-            "on-secondary": "#ffffff",
-            background: "#fff8f3",
-            "secondary-fixed": "#f7decf",
-            "surface-dim": "#e2d9ce",
-            "on-surface": "#1f1b14",
-            "primary-fixed-dim": "#ecbf7c",
-            "on-surface-variant": "#4f4539",
-            "on-background": "#1f1b14",
-            "surface-container-highest": "#ebe1d6",
-            "tertiary-container": "#9a8f8c",
-            "on-primary": "#ffffff",
-            "tertiary-fixed": "#ede0dc",
-            error: "#ba1a1a",
-            "on-tertiary-fixed-variant": "#4d4543",
-            "surface-container-lowest": "#ffffff",
-            "on-secondary-fixed": "#261910",
-            "inverse-primary": "#ecbf7c",
-            outline: "#807568",
-            "surface-container": "#f6ece1",
-            "on-primary-fixed-variant": "#5f4108",
-            "secondary-fixed-dim": "#dac2b4",
-            "surface-bright": "#fff8f3",
-            "surface-variant": "#ebe1d6",
-            tertiary: "#665c5a",
-            "on-error": "#ffffff",
-            "on-tertiary-container": "#302927",
-            "inverse-surface": "#353028",
-            "error-container": "#ffdad6",
-            "primary-fixed": "#ffddaf",
-            "on-secondary-container": "#725f53",
-            "on-secondary-fixed-variant": "#544339",
-            "inverse-on-surface": "#f9efe4",
-            "on-primary-fixed": "#281800",
-            "primary-container": "#b38b4d",
-            "surface-tint": "#7a581f",
-            "outline-variant": "#d2c4b4",
-            primary: "#7a581f",
-            "on-tertiary-fixed": "#211a18",
-            "on-error-container": "#93000a",
-            surface: "#fff8f3",
-            "on-tertiary": "#ffffff",
-            "secondary-container": "#f4dbcc",
-            "tertiary-fixed-dim": "#d0c4c0",
-            secondary: "#6d5b4f",
-          },
-          borderRadius: {
-            DEFAULT: "0.25rem",
-            lg: "0.5rem",
-            xl: "0.75rem",
-            full: "9999px",
-          },
-          spacing: {
-            "space-xs": "0.25rem",
-            gutter: "1.5rem",
-            margin: "3rem",
-            "margin-mobile": "1.25rem",
-            "space-xl": "3rem",
-            "space-md": "1rem",
-            "space-lg": "1.75rem",
-            "gutter-mobile": "1rem",
-            "space-sm": "0.5rem",
-          },
-          fontFamily: {
-            "verse-quote": ["Playfair Display"],
-            "body-md": ["Plus Jakarta Sans"],
-            "headline-lg-mobile": ["Playfair Display"],
-            "headline-lg": ["Playfair Display"],
-            "label-md": ["Plus Jakarta Sans"],
-            "body-sm": ["Plus Jakarta Sans"],
-            "label-lg": ["Plus Jakarta Sans"],
-            "display-lg-mobile": ["Playfair Display"],
-            "headline-sm": ["Playfair Display"],
-            "display-lg": ["Playfair Display"],
-            "label-sm": ["Plus Jakarta Sans"],
-            "body-lg": ["Plus Jakarta Sans"],
-            "headline-md": ["Playfair Display"],
-          },
-          fontSize: {
-            "verse-quote": [
-              "20px",
-              {
-                lineHeight: "32px",
-                letterSpacing: "0.02em",
-                fontWeight: "400",
-              },
-            ],
-            "body-md": ["15px", { lineHeight: "24px", fontWeight: "400" }],
-            "headline-lg-mobile": [
-              "28px",
-              { lineHeight: "36px", fontWeight: "400" },
-            ],
-            "headline-lg": [
-              "40px",
-              {
-                lineHeight: "48px",
-                letterSpacing: "-0.01em",
-                fontWeight: "400",
-              },
-            ],
-            "label-md": [
-              "12px",
-              {
-                lineHeight: "16px",
-                letterSpacing: "0.06em",
-                fontWeight: "500",
-              },
-            ],
-            "body-sm": ["13px", { lineHeight: "20px", fontWeight: "400" }],
-            "label-lg": [
-              "14px",
-              {
-                lineHeight: "20px",
-                letterSpacing: "0.04em",
-                fontWeight: "600",
-              },
-            ],
-            "display-lg-mobile": [
-              "36px",
-              {
-                lineHeight: "44px",
-                letterSpacing: "-0.01em",
-                fontWeight: "400",
-              },
-            ],
-            "headline-sm": [
-              "22px",
-              { lineHeight: "30px", fontWeight: "500" },
-            ],
-            "display-lg": [
-              "56px",
-              {
-                lineHeight: "64px",
-                letterSpacing: "-0.02em",
-                fontWeight: "400",
-              },
-            ],
-            "label-sm": [
-              "11px",
-              {
-                lineHeight: "14px",
-                letterSpacing: "0.08em",
-                fontWeight: "600",
-              },
-            ],
-            "body-lg": ["18px", { lineHeight: "28px", fontWeight: "400" }],
-            "headline-md": [
-              "28px",
-              { lineHeight: "36px", fontWeight: "500" },
-            ],
-          },
-        },
-      },
-    };
-  </script>
+  <script src="index-tailwind.js"></script>
 </head>
 
 <body
@@ -260,8 +98,8 @@
               <!-- Price Highlight Badge -->
               <div
                 class="inline-flex items-center gap-space-sm bg-surface-container-high/80 px-space-md py-space-xs rounded-xl shadow-sm">
-                <span class="material-symbols-outlined text-primary text-[22px]"
-                  style="font-variation-settings: &quot;FILL&quot; 1">auto_awesome</span>
+                <span
+                  class="material-symbols-outlined material-symbols-filled text-primary text-[22px]">auto_awesome</span>
                 <span class="font-label-lg text-label-lg text-on-primary-container">
                   Potes de Bênção a partir de <strong>R$ 33,00</strong>
                 </span>
@@ -302,8 +140,8 @@
                   <div
                     class="absolute bottom-4 left-4 right-4 bg-surface/90 backdrop-blur-md p-space-sm rounded-xl shadow-md flex items-center gap-space-sm">
                     <div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center shrink-0">
-                      <span class="material-symbols-outlined text-primary text-[20px]"
-                        style="font-variation-settings: &quot;FILL&quot; 1">game_playable</span>
+                      <span
+                        class="material-symbols-outlined material-symbols-filled text-primary text-[20px]">game_playable</span>
                     </div>
                     <div class="min-w-0">
                       <p class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-semibold">
@@ -1552,7 +1390,7 @@
               </label>
               <select
                 class="w-full px-space-md py-space-sm bg-surface-container-low rounded-xl text-on-surface font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-primary"
-                id="productSelect" onchange="updateSimulatorMessage()">
+                id="productSelect">
                 <option value="Pote de Bênção - Clássico (R$ 56,00)">
                   Pote de Bênção - Clássico (R$ 56,00)
                 </option>
@@ -1609,23 +1447,13 @@
             <div class="flex flex-col sm:flex-row items-center gap-space-sm">
               <button
                 class="w-full sm:w-1/2 py-space-sm px-space-md bg-surface-container-high hover:bg-surface-container-highest text-on-surface font-label-lg text-label-lg rounded-xl transition-all flex items-center justify-center gap-space-xs"
-                id="copyBtn" onclick="copySimulatorMessage()">
+                id="copyBtn">
                 <span class="material-symbols-outlined text-[18px]">content_copy</span>
                 <span id="copyBtnText">Copiar mensagem</span>
               </button>
               <button
                 class="w-full sm:w-1/2 py-space-sm px-space-md bg-primary-container hover:bg-primary text-on-primary font-label-lg text-label-lg rounded-xl shadow-md transition-all flex items-center justify-center gap-space-xs"
-                onclick="
-                    const p = document.getElementById('messagePreview');
-                    const t = encodeURIComponent(
-                      p ? p.textContent.trim() : 'Olá!',
-                    );
-                    window.open(
-                      'https://api.whatsapp.com/send?phone=5513997204589&amp;text=' +
-                        t,
-                      '_blank',
-                    );
-                  ">
+                id="openWhatsAppBtn">
                 <span class="material-symbols-outlined text-[18px]">send</span>
                 <span>Abrir no WhatsApp</span>
               </button>
@@ -1855,8 +1683,8 @@
         <div class="max-w-4xl mx-auto px-gutter-mobile md:px-gutter lg:px-margin space-y-space-md">
           <div
             class="w-12 h-12 rounded-full bg-surface-container mx-auto flex items-center justify-center text-primary shadow-sm">
-            <span class="material-symbols-outlined text-[28px]"
-              style="font-variation-settings: &quot;FILL&quot; 1">favorite</span>
+            <span
+              class="material-symbols-outlined material-symbols-filled text-[28px]">favorite</span>
           </div>
           <h2 class="font-headline-lg text-headline-lg text-on-surface max-w-2xl mx-auto">
             Que nunca faltem motivos para ter fé, agradecer e compartilhar
@@ -1903,78 +1731,7 @@
       </section>
     </div>
     <!-- Vanilla Interactive Scripts for Micro-Interactions -->
-    <script>
-      function selectProduct(productName) {
-        const selectElem = document.getElementById("productSelect");
-        if (selectElem) {
-          let found = false;
-          for (let i = 0; i < selectElem.options.length; i++) {
-            if (
-              selectElem.options[i].value.includes(productName) ||
-              productName.includes(
-                selectElem.options[i].text.split("(")[0].trim(),
-              )
-            ) {
-              selectElem.selectedIndex = i;
-              found = true;
-              break;
-            }
-          }
-          if (!found) {
-            selectElem.value = productName;
-          }
-          updateSimulatorMessage();
-        }
-        const contatoSection = document.getElementById("contato");
-        if (contatoSection) {
-          contatoSection.scrollIntoView({ behavior: "smooth" });
-        }
-      }
-
-      function updateSimulatorMessage() {
-        const selectElem = document.getElementById("productSelect");
-        const previewElem = document.getElementById("messagePreview");
-        if (!selectElem || !previewElem) return;
-
-        const chosen = selectElem.value;
-        const msg = `Olá! Conheci a ORANDO SENHOR através do site e gostaria de saber mais sobre o modelo ${chosen}. Poderia me informar a disponibilidade e as condições de pagamento e entrega?`;
-        previewElem.textContent = msg;
-      }
-
-      function copySimulatorMessage() {
-        const previewElem = document.getElementById("messagePreview");
-        const copyBtnText = document.getElementById("copyBtnText");
-        if (!previewElem) return;
-
-        navigator.clipboard
-          .writeText(previewElem.textContent.trim())
-          .then(() => {
-            if (copyBtnText) {
-              copyBtnText.textContent = "Mensagem copiada!";
-              setTimeout(() => {
-                copyBtnText.textContent = "Copiar mensagem";
-              }, 2500);
-            }
-          })
-          .catch((err) => {
-            console.error("Falha ao copiar:", err);
-          });
-      }
-
-      function openWhatsAppSimulator() {
-        const previewElem = document.getElementById("messagePreview");
-        const text = encodeURIComponent(
-          previewElem
-            ? previewElem.textContent.trim()
-            : "Olá, gostaria de fazer um pedido na ORANDO SENHOR!",
-        );
-        // WhatsApp direct deep link
-        window.open(
-          `https://api.whatsapp.com/send?phone=5513997204589&text=${text}`,
-          "_blank",
-        );
-      }
-    </script>
+    <script src="index.js"></script>
   </main>
   <footer class="w-full bg-surface-container-low text-on-surface">
     <div class="max-w-7xl mx-auto px-gutter-mobile md:px-gutter lg:px-margin pt-space-xl pb-space-lg">
@@ -2061,20 +1818,10 @@
 
   <div id="whatsapp-floating-widget"
     class="fixed bottom-6 right-6 z-50 flex flex-col items-end gap-3 max-w-[320px] sm:max-w-sm">
-    <div id="whatsapp-chat-balloon" style="
-          transform: translateY(0px);
-          pointer-events: auto;
-          transition:
-            opacity 700ms ease-out,
-            transform 700ms ease-out;
-          opacity: 1;
-        "
+    <div id="whatsapp-chat-balloon"
       class="bg-surface-container-lowest rounded-2xl p-space-sm shadow-xl border border-outline-variant/30 transform origin-bottom-right relative"
       data-stitch-orig-opacity="0">
-      <button type="button" onclick="
-            event.stopPropagation();
-            this.closest('#whatsapp-chat-balloon').style.display = 'none';
-          "
+      <button type="button" id="closeWhatsAppBalloon"
         class="absolute top-2 right-2 text-outline hover:text-on-surface p-1 rounded-full transition-colors leading-none"
         aria-label="Fechar mensagem">
         <span class="material-symbols-outlined text-[16px]">close</span>
@@ -2119,11 +1866,6 @@
           class="text-[14px] font-bold">Fale conosco pelo WhatsApp</span>
       </div>
     </a>
-    <div id="whatsapp-timer-handler" style="display: none">
-      <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
-        onload="setTimeout(function(){ var b = document.getElementById('whatsapp-chat-balloon'); if(b &amp, b.style.display !== 'none'){ b.style.opacity = '1'; b.style.transform = 'translateY(0)'; b.style.pointerEvents = 'auto'; } }, 4000);"
-        alt="" />
-    </div>
   </div>
 </body>
 
